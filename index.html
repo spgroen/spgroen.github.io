@@ -40,6 +40,13 @@ h1{font-size:62px;line-height:56px;letter-spacing:-2px}
 .bon .rijen{margin:16px 0 0}
 .waar{padding:0;align-items:center;border-bottom:1px solid var(--lijn)}
 .waar input{height:44px;width:100%;min-width:0;border:0;padding:0;border-radius:0;font:600 16px Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:none;-webkit-appearance:none;appearance:none}
+.plek{display:flex;align-items:center;gap:6px;min-width:0}
+.plek input{flex:1}
+#locatie{flex:none;height:44px;padding:0;background:none;color:var(--inkt);font-size:15px;display:flex;align-items:center}
+#locatie[hidden]{display:none}
+#locatie svg{margin-right:-18px;position:relative;left:6px}
+#locatie span{background:#E9ECEE;border-radius:6px;padding:6px 10px 6px 30px;line-height:20px}
+#locatie:active span{background:#D5DADD}
 .waar input::placeholder{color:#5D6468;opacity:1}
 .onder{margin-top:12px;height:54px;display:flex;align-items:center;justify-content:space-between}
 .kleuren{display:flex}.kleuren i{width:20px;height:20px}
@@ -97,7 +104,7 @@ h1{font-size:62px;line-height:56px;letter-spacing:-2px}
 <div class="rij"><span>Materiaal</span><b>Data, dashboards en AI</b></div>
 <div class="rij"><span>Oplage</span><b>1, speciaal voor jou</b></div>
 <div class="rij"><span>Gesproken op</span><b id="wanneer">vandaag</b></div>
-<div class="rij waar"><label for="waar">Waar</label><input id="waar" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="Vul zelf in"></div>
+<div class="rij waar"><label for="waar">Waar</label><span class="plek"><input id="waar" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="Vul zelf in"><button type="button" id="locatie" aria-label="Vul de plek in met mijn locatie"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 15C7 15 13 10.2 13 6.5A6 6 0 0 0 1 6.5C1 10.2 7 15 7 15Z"></path><circle cx="7" cy="6.5" r="1.9"></circle></svg><span>Locatie</span></button></span></div>
 </div>
 <div class="onder"><span class="kleuren" aria-hidden="true"><i style="background:#00AEEF"></i><i style="background:#EC008C"></i><i style="background:#FFF200"></i><i style="background:#15181A"></i></span><span class="stempel">Akkoord</span></div>
 <div class="gaten" style="--gat:#F0B400" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -169,12 +176,38 @@ h1{font-size:62px;line-height:56px;letter-spacing:-2px}
   const uur = twee(scan.getHours()) + ':' + twee(scan.getMinutes());
   $('wanneer').textContent = scan.toLocaleDateString('nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' + uur;
 
+  /* Waar: zelf typen, via ?waar= in het adres, of met de locatie van de bezoeker */
+  const veld = $('waar'), pin = $('locatie'), pinTekst = pin.querySelector('span');
+  let gevonden = '';
+  const toonPin = () => { pin.hidden = !!veld.value || !navigator.geolocation; };
+  const mislukt = () => { veld.placeholder = 'Typ de plek zelf'; pinTekst.textContent = 'Locatie'; pin.disabled = false; pin.hidden = true; };
+  const vulPlek = () => {
+    pin.disabled = true; pinTekst.textContent = 'Zoeken';
+    navigator.geolocation.getCurrentPosition(async (p) => {
+      try {
+        // Afgerond op ongeveer 100 meter: genoeg voor de plaatsnaam.
+        const r = await fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse?type=woonplaats&rows=1&fl=woonplaatsnaam,afstand&lat=' + p.coords.latitude.toFixed(3) + '&lon=' + p.coords.longitude.toFixed(3), { signal: AbortSignal.timeout(8000) });
+        const plaats = (await r.json()).response.docs[0];
+        if (!plaats || plaats.afstand > 1000) return mislukt();
+        if (!veld.value) { gevonden = plaats.woonplaatsnaam; veld.value = gevonden; }
+        pinTekst.textContent = 'Locatie'; pin.disabled = false; toonPin();
+      } catch (e) { mislukt(); }
+    }, mislukt, { timeout: 12000, maximumAge: 600000 });
+  };
+  pin.addEventListener('click', vulPlek);
+  veld.addEventListener('input', toonPin);
+  veld.addEventListener('keydown', (e) => { if (e.key === 'Enter') veld.blur(); });
+  const vooraf = (new URLSearchParams(location.search).get('waar') || '').trim().slice(0, 80);
+  if (vooraf) { gevonden = vooraf; veld.value = vooraf; }
+  toonPin();
+  if (!vooraf && navigator.permissions) navigator.permissions.query({ name: 'geolocation' }).then((s) => { if (s.state === 'granted') vulPlek(); }).catch(() => {});
+
   /* Contact opslaan */
   const esc = (s) => s.replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/([,;])/g, '\\$1');
   const vouw = (regel) => regel.replace(/(.{74})(?=.)/g, '$1\r\n ');
   const kaartje = () => {
     const waar = $('waar').value.trim();
-    const notitie = 'Ontmoet op ' + scan.toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }) + (waar ? ', ' + waar : '');
+    const notitie = 'Ontmoet op ' + scan.toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }) + (waar ? (waar === gevonden ? ' in ' : ', ') + waar : '');
     return [
       'BEGIN:VCARD', 'VERSION:3.0', 'N:Groen;Stijn;;;', 'FN:Stijn Groen', 'ORG:Simian B.V.',
       'TITLE:Operational Data & AI Solutions Analyst',
