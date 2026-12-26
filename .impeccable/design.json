@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T22:37:52+00:00",
+  "title": "Design System: Stijn Groen",
+  "extensions": {
+    "colorMeta": {
+      "drukkersgeel": {
+        "role": "primary",
+        "displayName": "Drukkersgeel",
+        "canonical": "#F0B400",
+        "tonalRamp": [
+          "oklch(15% 0.074 84)",
+          "oklch(27% 0.115 84)",
+          "oklch(39% 0.148 84)",
+          "oklch(51% 0.165 84)",
+          "oklch(63% 0.165 84)",
+          "oklch(75% 0.140 84)",
+          "oklch(86% 0.082 84)",
+          "oklch(95% 0.033 84)"
+        ]
+      },
+      "inkt": {
+        "role": "neutral",
+        "displayName": "Inkt",
+        "canonical": "#15181A",
+        "tonalRamp": [
+          "oklch(15% 0.003 237)",
+          "oklch(27% 0.004 237)",
+          "oklch(39% 0.005 237)",
+          "oklch(51% 0.006 237)",
+          "oklch(63% 0.006 237)",
+          "oklch(75% 0.005 237)",
+          "oklch(86% 0.003 237)",
+          "oklch(95% 0.001 237)"
+        ]
+      },
+      "papier": {
+        "role": "neutral",
+        "displayName": "Papier",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(39% 0.000 0)",
+          "oklch(51% 0.000 0)",
+          "oklch(63% 0.000 0)",
+          "oklch(75% 0.000 0)",
+          "oklch(86% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "akkoord-magenta": {
+        "role": "secondary",
+        "displayName": "Akkoord-magenta",
+        "canonical": "#C4006F",
+        "tonalRamp": [
+          "oklch(15% 0.098 357)",
+          "oklch(27% 0.153 357)",
+          "oklch(39% 0.196 357)",
+          "oklch(51% 0.218 357)",
+          "oklch(63% 0.218 357)",
+          "oklch(75% 0.185 357)",
+          "oklch(86% 0.109 357)",
+          "oklch(95% 0.044 357)"
+        ]
+      },
+      "lood": {
+        "role": "neutral",
+        "displayName": "Lood",
+        "canonical": "#4A5156",
+        "tonalRamp": [
+          "oklch(15% 0.006 239)",
+          "oklch(27% 0.009 239)",
+          "oklch(39% 0.011 239)",
+          "oklch(51% 0.012 239)",
+          "oklch(63% 0.012 239)",
+          "oklch(75% 0.010 239)",
+          "oklch(86% 0.006 239)",
+          "oklch(95% 0.002 239)"
+        ]
+      },
+      "invulgrijs": {
+        "role": "neutral",
+        "displayName": "Invulgrijs",
+        "canonical": "#5D6468",
+        "tonalRamp": [
+          "oklch(15% 0.005 233)",
+          "oklch(27% 0.008 233)",
+          "oklch(39% 0.010 233)",
+          "oklch(51% 0.011 233)",
+          "oklch(63% 0.011 233)",
+          "oklch(75% 0.009 233)",
+          "oklch(86% 0.005 233)",
+          "oklch(95% 0.002 233)"
+        ]
+      },
+      "randgrijs": {
+        "role": "neutral",
+        "displayName": "Randgrijs",
+        "canonical": "#7B848B",
+        "tonalRamp": [
+          "oklch(15% 0.007 241)",
+          "oklch(27% 0.011 241)",
+          "oklch(39% 0.014 241)",
+          "oklch(51% 0.015 241)",
+          "oklch(63% 0.015 241)",
+          "oklch(75% 0.013 241)",
+          "oklch(86% 0.008 241)",
+          "oklch(95% 0.003 241)"
+        ]
+      },
+      "bonlijn": {
+        "role": "neutral",
+        "displayName": "Bonlijn",
+        "canonical": "#B9BEC2",
+        "tonalRamp": [
+          "oklch(15% 0.004 242)",
+          "oklch(27% 0.006 242)",
+          "oklch(39% 0.007 242)",
+          "oklch(51% 0.008 242)",
+          "oklch(63% 0.008 242)",
+          "oklch(75% 0.007 242)",
+          "oklch(86% 0.004 242)",
+          "oklch(95% 0.002 242)"
+        ]
+      },
+      "toetsgrijs": {
+        "role": "neutral",
+        "displayName": "Toetsgrijs",
+        "canonical": "#E9ECEE",
+        "tonalRamp": [
+          "oklch(15% 0.002 236)",
+          "oklch(27% 0.003 236)",
+          "oklch(39% 0.004 236)",
+          "oklch(51% 0.004 236)",
+          "oklch(63% 0.004 236)",
+          "oklch(75% 0.004 236)",
+          "oklch(86% 0.002 236)",
+          "oklch(95% 0.001 236)"
+        ]
+      },
+      "toetsgrijs-ingedrukt": {
+        "role": "neutral",
+        "displayName": "Toetsgrijs ingedrukt",
+        "canonical": "#D5DADD",
+        "tonalRamp": [
+          "oklch(15% 0.003 234)",
+          "oklch(27% 0.005 234)",
+          "oklch(39% 0.006 234)",
+          "oklch(51% 0.007 234)",
+          "oklch(63% 0.007 234)",
+          "oklch(75% 0.006 234)",
+          "oklch(86% 0.003 234)",
+          "oklch(95% 0.001 234)"
+        ]
+      },
+      "sleufgrijs": {
+        "role": "neutral",
+        "displayName": "Sleufgrijs",
+        "canonical": "#3A4046",
+        "tonalRamp": [
+          "oklch(15% 0.006 248)",
+          "oklch(27% 0.009 248)",
+          "oklch(39% 0.012 248)",
+          "oklch(51% 0.013 248)",
+          "oklch(63% 0.013 248)",
+          "oklch(75% 0.011 248)",
+          "oklch(86% 0.007 248)",
+          "oklch(95% 0.003 248)"
+        ]
+      },
+      "schermzwart": {
+        "role": "neutral",
+        "displayName": "Schermzwart",
+        "canonical": "#050607",
+        "tonalRamp": [
+          "oklch(15% 0.002 245)",
+          "oklch(27% 0.003 245)",
+          "oklch(39% 0.003 245)",
+          "oklch(51% 0.004 245)",
+          "oklch(63% 0.004 245)",
+          "oklch(75% 0.003 245)",
+          "oklch(86% 0.002 245)",
+          "oklch(95% 0.001 245)"
+        ]
+      },
+      "proces-cyaan": {
+        "role": "tertiary",
+        "displayName": "Proces cyaan",
+        "canonical": "#00AEEF",
+        "tonalRamp": [
+          "oklch(15% 0.067 234)",
+          "oklch(27% 0.104 234)",
+          "oklch(39% 0.134 234)",
+          "oklch(51% 0.149 234)",
+          "oklch(63% 0.149 234)",
+          "oklch(75% 0.127 234)",
+          "oklch(86% 0.074 234)",
+          "oklch(95% 0.030 234)"
+        ]
+      },
+      "proces-magenta": {
+        "role": "tertiary",
+        "displayName": "Proces magenta",
+        "canonical": "#EC008C",
+        "tonalRamp": [
+          "oklch(15% 0.114 355)",
+          "oklch(27% 0.177 355)",
+          "oklch(39% 0.227 355)",
+          "oklch(51% 0.253 355)",
+          "oklch(63% 0.253 355)",
+          "oklch(75% 0.215 355)",
+          "oklch(86% 0.126 355)",
+          "oklch(95% 0.051 355)"
+        ]
+      },
+      "proces-geel": {
+        "role": "tertiary",
+        "displayName": "Proces geel",
+        "canonical": "#FFF200",
+        "tonalRamp": [
+          "oklch(15% 0.090 106)",
+          "oklch(27% 0.140 106)",
+          "oklch(39% 0.180 106)",
+          "oklch(51% 0.200 106)",
+          "oklch(63% 0.200 106)",
+          "oklch(75% 0.170 106)",
+          "oklch(86% 0.100 106)",
+          "oklch(95% 0.040 106)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "De naam op het kaartje"
+      },
+      "display-besloten": {
+        "displayName": "Display besloten",
+        "purpose": "Kop van de wachtwoordpagina"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Sectiekoppen"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Kop op een antwoordbon"
+      },
+      "belofte": {
+        "displayName": "Belofte",
+        "purpose": "De zin onder de naam"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Uitleg"
+      },
+      "bonregel": {
+        "displayName": "Bonregel",
+        "purpose": "Gegevens op een bon"
+      },
+      "knop": {
+        "displayName": "Knop",
+        "purpose": "Knoppen"
+      },
+      "bijschrift": {
+        "displayName": "Bijschrift",
+        "purpose": "Uitleg bij een veld of knop"
+      },
+      "stempel": {
+        "displayName": "Stempel",
+        "purpose": "Stempels"
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "SQL-blok"
+      }
+    },
+    "shadows": [
+      {
+        "name": "afdekrand",
+        "value": "0 0 0 8px #F0B400",
+        "purpose": "Dekt inhoud af achter de plakkende knoppen; geen hoogte-effect."
+      },
+      {
+        "name": "foutrand",
+        "value": "0 0 0 3px #F0B400",
+        "purpose": "Rand om een ongeldig invoerveld."
+      }
+    ],
+    "motion": [
+      {
+        "name": "bon-uitrollen",
+        "value": ".6s cubic-bezier(.3,.7,.3,1)",
+        "purpose": "De bon rolt uit bij binnenkomst."
+      },
+      {
+        "name": "stempel-landen",
+        "value": ".35s .55s cubic-bezier(.3,.7,.3,1)",
+        "purpose": "Het stempel landt na de bon."
+      },
+      {
+        "name": "antwoord-schuiven",
+        "value": ".45s cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Het antwoord komt uit de gleuf."
+      },
+      {
+        "name": "pak-verplaatsen",
+        "value": ".45s ease-in-out",
+        "purpose": "Het pak gaat naar het gekozen station."
+      },
+      {
+        "name": "pijl",
+        "value": ".15s",
+        "purpose": "Pijl in de lijnknop bij hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "zeer-smal",
+        "value": "max 359px"
+      },
+      {
+        "name": "smal",
+        "value": "max 374px"
+      },
+      {
+        "name": "compact",
+        "value": "max 389px"
+      },
+      {
+        "name": "ruim",
+        "value": "600px"
+      },
+      {
+        "name": "laptop",
+        "value": "1000px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hoofdknop",
+      "kind": "button",
+      "refersTo": "knop-hoofd",
+      "description": "De belangrijkste actie, zoals Contact opslaan.",
+      "html": "<button class=\"ds-hoofd\">Contact opslaan</button>",
+      "css": ".ds-hoofd{min-height:56px;padding:4px 24px;border:0;border-radius:6px;background:#15181A;color:#fff;font:600 18px Tekst,\"Arial Narrow\",Arial,sans-serif;cursor:pointer;}.ds-hoofd:active{opacity:.75}.ds-hoofd:focus-visible{outline:3px solid #15181A;outline-offset:2px}.ds-hoofd:hover{background:#15181A}"
+    },
+    {
+      "name": "Papierknop",
+      "kind": "button",
+      "refersTo": "knop-papier",
+      "description": "Gelijkwaardige acties op geel.",
+      "html": "<button class=\"ds-papier\">LinkedIn</button>",
+      "css": ".ds-papier{min-height:56px;padding:4px 24px;border:0;border-radius:6px;background:#fff;color:#15181A;font:600 18px Tekst,\"Arial Narrow\",Arial,sans-serif;cursor:pointer;}.ds-papier:active{opacity:.75}.ds-papier:focus-visible{outline:3px solid #15181A;outline-offset:2px}.ds-papier:hover{background:#fff}"
+    },
+    {
+      "name": "Lijnknop",
+      "kind": "button",
+      "refersTo": "knop-lijn",
+      "description": "Doorgaan naar het portfolio.",
+      "html": "<button class=\"ds-lijn\">Bekijk mijn projecten <svg aria-hidden=\"true\" width=\"20\" height=\"14\" viewBox=\"0 0 20 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M0 7h18M12 1l6 6-6 6\"/></svg></button>",
+      "css": ".ds-lijn{min-height:56px;padding:4px 24px;border:0;border-radius:6px;background:transparent;color:#15181A;font:600 18px Tekst,\"Arial Narrow\",Arial,sans-serif;cursor:pointer;border:2px solid #15181A;display:inline-flex;align-items:center;gap:24px}.ds-lijn:active{opacity:.75}.ds-lijn:focus-visible{outline:3px solid #15181A;outline-offset:2px}.ds-lijn svg{transition:transform .15s}.ds-lijn:hover,.ds-lijn:active{background:#15181A;color:#fff;opacity:1}.ds-lijn:hover svg{transform:translateX(4px)}@media (prefers-reduced-motion:reduce){.ds-lijn svg{transition:none}}"
+    },
+    {
+      "name": "Vraagkeuze",
+      "kind": "chip",
+      "refersTo": "keuze",
+      "description": "Eén keuze uit een groep, op inkt.",
+      "html": "<div class=\"ds-vragen\" role=\"radiogroup\" aria-label=\"Vragen\"><button class=\"ds-keuze\" role=\"radio\" aria-checked=\"true\">Wat los je op?</button><button class=\"ds-keuze\" role=\"radio\" aria-checked=\"false\">Wat bouw je?</button></div>",
+      "css": ".ds-vragen{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px;background:#15181A}.ds-keuze{min-height:52px;padding:4px 8px;border:1.5px solid #7B848B;border-radius:6px;background:transparent;color:#fff;font:600 17px Tekst,\"Arial Narrow\",Arial,sans-serif;cursor:pointer}.ds-keuze[aria-checked=true]{border-color:#F0B400;background:#F0B400;color:#15181A}.ds-keuze:hover{cursor:pointer}.ds-keuze:active{opacity:1}.ds-keuze:focus-visible{outline:3px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Station",
+      "kind": "chip",
+      "refersTo": "station",
+      "description": "Genummerde stap in de fabriek.",
+      "html": "<div class=\"ds-stations\" role=\"radiogroup\" aria-label=\"Stappen\"><button class=\"ds-station\" role=\"radio\" aria-checked=\"true\"><i>1</i>Data</button><button class=\"ds-station\" role=\"radio\" aria-checked=\"false\"><i>2</i>Inzicht</button></div>",
+      "css": ".ds-stations{display:flex;gap:6px;padding:16px;background:#F0B400}.ds-station{flex:1;min-height:56px;padding:0 6px;display:grid;justify-items:center;align-content:center;gap:3px;border:0;border-radius:6px;background:#fff;color:#15181A;font:700 16px Tekst,\"Arial Narrow\",Arial,sans-serif;cursor:pointer}.ds-station i{display:grid;place-items:center;width:1.45em;height:1.45em;border:1.5px solid currentColor;border-radius:50%;font-size:14px;font-style:normal;line-height:1}.ds-station[aria-checked=true]{background:#15181A;color:#fff}.ds-station:hover{cursor:pointer}.ds-station:active{opacity:1}.ds-station:focus-visible{outline:3px solid #15181A;outline-offset:2px}"
+    },
+    {
+      "name": "Wachtwoordveld",
+      "kind": "input",
+      "refersTo": "invoerveld",
+      "description": "Los veld met label en foutmelding.",
+      "html": "<div class=\"ds-veld\"><label for=\"ds-w\">Wachtwoord</label><input id=\"ds-w\" type=\"password\" aria-invalid=\"true\" aria-describedby=\"ds-m\"><p id=\"ds-m\" class=\"ds-melding\">Dit wachtwoord klopt niet.</p></div>",
+      "css": ".ds-veld{padding:16px;background:#fff;color:#15181A;font:700 18px/1.35 Tekst,\"Arial Narrow\",Arial,sans-serif}.ds-veld label{display:block}.ds-veld input{box-sizing:border-box;width:100%;min-height:52px;margin-top:6px;border:2px solid #15181A;border-radius:6px;padding:0 14px;font:18px ui-monospace,Menlo,monospace;color:#15181A;background:#fff}.ds-veld input[aria-invalid=true]{box-shadow:0 0 0 3px #F0B400}.ds-veld input:focus-visible{outline:3px solid #15181A;outline-offset:3px}.ds-melding{margin:8px 0 0;padding:8px 12px;background:#F0B400}"
+    },
+    {
+      "name": "Orderbon",
+      "kind": "card",
+      "refersTo": "bon",
+      "description": "De enige kaart: kopregel, kop, bonregels en gaatjes.",
+      "html": "<div class=\"ds-vlak\"><div class=\"ds-bon\"><div class=\"ds-boven\"><span>Orderbon kennismaking</span><span>Nr. 1 van 1</span></div><h3>Stijn<br>Groen</h3><div class=\"ds-rij\"><span>Werkgever</span><b>Simian B.V., Westerbroek</b></div><span class=\"ds-gaten\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div>",
+      "css": ".ds-vlak{padding:0 16px 32px;background:#F0B400}.ds-bon{position:relative;padding:14px 16px 24px;background:#fff;color:#15181A;font:400 16px/1.312 Tekst,\"Arial Narrow\",Arial,sans-serif}.ds-boven{display:flex;justify-content:space-between;gap:12px;font-weight:600}.ds-bon h3{margin:8px 0 12px;font:800 72px/.905 Kop,\"Arial Narrow\",Arial,sans-serif;letter-spacing:-.032em}.ds-rij{display:flex;gap:10px;padding:5px 0;border-top:1px solid #B9BEC2}.ds-rij span{flex:0 0 6.5em}.ds-rij b{font-weight:600}.ds-gaten{position:absolute;left:0;right:0;bottom:-6px;padding:0 8px;display:flex;justify-content:space-between}.ds-gaten i{width:12px;height:12px;border-radius:50%;background:#F0B400}"
+    },
+    {
+      "name": "Stempel Akkoord",
+      "kind": "custom",
+      "refersTo": "stempel-akkoord",
+      "description": "Status goedgekeurd; enige plek voor magenta.",
+      "html": "<span class=\"ds-stempel\">Akkoord</span>",
+      "css": ".ds-stempel{display:inline-block;margin:16px;transform:rotate(-9deg);border:3px solid #C4006F;border-radius:6px;padding:4px 12px;color:#C4006F;font:700 30px/1.133 Tekst,\"Arial Narrow\",Arial,sans-serif;animation:ds-stempel .35s cubic-bezier(.3,.7,.3,1) backwards}@keyframes ds-stempel{from{transform:rotate(-9deg) scale(1.8);opacity:0}}@media (prefers-reduced-motion:reduce){.ds-stempel{animation:none}}"
+    },
+    {
+      "name": "SQL-blok",
+      "kind": "custom",
+      "refersTo": "codeblok",
+      "description": "De vraag als databasecode, onder het gewone antwoord.",
+      "html": "<p class=\"ds-sql\"><b>SELECT</b> probleem, aanpak\n<b>FROM</b> werkvloer\n<b>WHERE</b> kan_beter = TRUE;</p>",
+      "css": ".ds-sql{margin:0;padding:12px 14px;border-radius:6px;background:#050607;color:#fff;font:400 13px/1.6 Mono,ui-monospace,Menlo,monospace;white-space:pre-wrap}.ds-sql b{color:#F0B400;font-weight:600}"
+    }
+  ],
+  "narrative": {
+    "northStar": "De orderbon",
+    "overview": "Elke pagina is een bon die net van de pers rolt. Wit papier ligt op een vol vlak drukkersgeel, de gegevens staan in vaste regels met een dunne lijn ertussen, en onderaan zitten de gaatjes van de afscheurrand. Een stempel zegt hoe het ervoor staat.\n\nDe bon is een werkdocument en geen decor. Hij is fris gedrukt, plat en direct leesbaar: grote smalle letters, harde vlakken en geen nep-ouderdom. Wat uit de drukkerij komt, heeft een taak. Regels ordenen gegevens, het stempel meldt een status en de gleuf laat een antwoord naar buiten komen.\n\nDe stijl wijst vier richtingen af: de standaard techsite met kleurverlopen en gloed, nostalgisch drukwerk met vergeeld papier en vlekken, het neutrale zakelijke cv, en grapjes die belangrijker worden dan de inhoud.",
+    "keyCharacteristics": [
+      "Wit papier op volle vlakken geel of inkt",
+      "Zeer vette, smalle koppen tegenover een smalle leesletter",
+      "Gegevens als bonregels: links het label, rechts het antwoord",
+      "Rechte bon, licht afgeronde knoppen",
+      "Plat, zonder schaduw",
+      "Eén korte beweging bij binnenkomst: de bon rolt uit, het stempel landt"
+    ],
+    "rules": [
+      {
+        "name": "The Akkoord Rule",
+        "body": "Magenta betekent goedgekeurd en verder niets. De kleurbalk en tekeningen zijn de enige uitzondering; knoppen, links, cijfers, fouten en meldingen krijgen nooit magenta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Volle Vlakken Rule",
+        "body": "Een sectie is helemaal geel of helemaal inkt. Kleur loopt nooit over in een andere kleur.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gewicht Rule",
+        "body": "Op een bonregel is het label gewoon en het antwoord halfvet. Zo vindt het oog het antwoord zonder extra kleur.",
+        "section": "typography"
+      },
+      {
+        "name": "The Gewone Zin Rule",
+        "body": "Labels en koppen staan in gewone zinnen: nooit in hoofdletters en nooit met extra letterafstand.",
+        "section": "typography"
+      },
+      {
+        "name": "The Duim Rule",
+        "body": "Losse knoppen zijn minstens 52px hoog en hoofdacties 56px. Kleine bediening op de bon en tekstlinks houden een raakvlak van minstens 44px.",
+        "section": "layout"
+      },
+      {
+        "name": "The Plat Papier Rule",
+        "body": "Een bon ligt op de ondergrond en zweeft er niet boven. Een vage schaduw onder een bon of knop is fout.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** begin een nieuwe pagina met een bon: kopregel, grote kop, bonregels en gaatjes onderaan.",
+      "**Do** bewaar magenta (#C4006F) voor het stempel Akkoord.",
+      "**Do** toon fouten en meldingen in drukkersgeel (#F0B400) met inkt (#15181A) en een duidelijke zin.",
+      "**Do** maak een gekozen knop helemaal gevuld, zodat de keuze ook zonder kleur te zien is.",
+      "**Do** laat tekst en knoppen meegroeien met grotere letters: gebruik minimale hoogtes en regelhoogtes zonder eenheid.",
+      "**Do** zet animaties uit bij prefers-reduced-motion."
+    ],
+    "donts": [
+      "**Don't** gebruik kleurverlopen, gloed, zwevende kaarten of paarse AI-stijl.",
+      "**Don't** maak het papier oud: geen vergeeld papier, vlekken of versleten letters.",
+      "**Don't** val terug op een neutraal, grijsblauw cv.",
+      "**Don't** voeg cartooneske effecten of grapjes toe die de inhoud in de weg zitten.",
+      "**Don't** zet iets anders dan een stempel scheef.",
+      "**Don't** rond de hoeken van een bon af.",
+      "**Don't** gebruik monospace als decoratie; het is voor code en wachtwoorden."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "c9b68e943a4d336833f857c059910644f6b2d155450a73afd98a6218a8957838"
+  }
+}
