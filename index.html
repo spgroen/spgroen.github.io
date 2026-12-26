@@ -23,8 +23,8 @@ html{background:var(--geel);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;font-family:Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:var(--geel);overflow-x:hidden}
 .kolom{max-width:430px;margin:0 auto;padding:0 16px}
 h1,h2,h3{margin:0;font-family:Kop,"Arial Narrow",Arial,sans-serif;font-weight:800}
-h2{font-size:40px;line-height:1.05;word-spacing:2px}
-button,a.knop{font:600 18px Tekst,"Arial Narrow",Arial,sans-serif;border:0;border-radius:6px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+h2{font-size:2.5rem;line-height:1.05;word-spacing:2px}
+button,a.knop{font:600 1.125rem Tekst,"Arial Narrow",Arial,sans-serif;border:0;border-radius:6px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--inkt);outline-offset:2px}
 .geel{background:var(--geel)}
 .donker{background:var(--inkt);color:#fff}
@@ -33,31 +33,32 @@ button,a.knop{font:600 18px Tekst,"Arial Narrow",Arial,sans-serif;border:0;borde
 section{overflow-x:clip}
 .eerste{padding-bottom:26px}
 .bon{position:relative;background:#fff;padding:14px 16px 16px;animation:rol .6s cubic-bezier(.3,.7,.3,1)}
-.boven{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600}
+.boven{display:flex;justify-content:space-between;gap:12px;font-size:1rem;font-weight:600}
 .naam{margin-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
-h1{font-size:72px;font-size:clamp(52px,min(21.4vw,17svh - 41px),84px);line-height:.905;letter-spacing:-.032em}
+h1{font-size:4.5rem;font-size:clamp(52px,min(21.4vw,17svh - 41px),84px);line-height:.905;letter-spacing:-.032em}
 .naam img{width:108px;width:clamp(92px,15svh + 9px,108px);height:auto;aspect-ratio:1;margin-top:4px;border-radius:50%;object-fit:cover;flex:none}
-.belofte{margin:10px 0 0;font-size:20px;line-height:1.15;font-weight:700;letter-spacing:-.1px;text-wrap:balance}
+.belofte{margin:10px 0 0;font-size:1.25rem;line-height:1.15;font-weight:700;letter-spacing:-.1px;text-wrap:balance}
 .heel{display:inline-block}
-.rij{display:flex;flex-wrap:wrap;column-gap:10px;padding:5px 0;border-top:1px solid var(--lijn);font-size:16px;line-height:1.312}
+.rij{display:flex;flex-wrap:wrap;column-gap:10px;padding:5px 0;border-top:1px solid var(--lijn);font-size:1rem;line-height:1.312}
 .rij>:first-child{flex:0 0 6.5em}.rij>:last-child{flex:1 1 8.4em;min-width:0}
 .rij b{font-weight:600}
 .bon .rijen{margin:10px 0 0}
 .waar{padding:0;align-items:center}
-.waaruitleg{margin:-4px 0 0;padding-bottom:7px;border-bottom:1px solid var(--lijn);font-size:15px;line-height:1.267;color:#4A5156}
-.waar input{min-height:44px;width:100%;min-width:0;border:0;padding:0;border-radius:0;font:600 16px Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:none;-webkit-appearance:none;appearance:none}
+.waaruitleg{margin:-4px 0 0;padding-bottom:7px;border-bottom:1px solid var(--lijn);font-size:0.9375rem;line-height:1.267;color:#4A5156}
+.waar input{min-height:44px;width:100%;min-width:0;border:0;padding:0;border-radius:0;font:600 1rem Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:none;-webkit-appearance:none;appearance:none}
 .plek{display:flex;align-items:center;gap:6px;min-width:0}
 .plek input{flex:1}
-#locatie{flex:none;height:44px;padding:0;background:none;color:var(--inkt);font-size:15px;display:flex;align-items:center}
+#locatie{flex:none;height:44px;padding:0;background:none;color:var(--inkt);font-size:0.9375rem;display:flex;align-items:center}
 #locatie[hidden]{display:none}
 #locatie svg{margin-right:-18px;position:relative;left:6px}
 #locatie span{background:#E9ECEE;border-radius:6px;padding:6px 10px 6px 30px;line-height:1.333}
 #locatie:active span{background:#D5DADD}
+.waar input{padding:0 8px;margin-left:-8px}.waar input:focus-visible{outline-offset:-4px}
 .waar input::placeholder{color:#5D6468;opacity:1}
 .onder{margin-top:8px;min-height:52px;gap:0 8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.oplage{display:grid;gap:4px;font-size:16px;line-height:1.25;white-space:nowrap}
+.oplage{display:grid;gap:4px;font-size:1rem;line-height:1.25;white-space:nowrap}
 .kleuren{display:flex}.kleuren i{width:20px;height:20px}
-.stempel{transform:rotate(-9deg);border:3px solid #C4006F;border-radius:6px;color:#C4006F;padding:4px 12px;margin-right:-24px;font-size:30px;line-height:1.133;font-weight:700;animation:stempel .35s .55s cubic-bezier(.3,.7,.3,1) backwards}
+.stempel{transform:rotate(-9deg);border:3px solid #C4006F;border-radius:6px;color:#C4006F;padding:4px 12px;margin-right:-24px;font-size:1.875rem;line-height:1.133;font-weight:700;animation:stempel .35s .55s cubic-bezier(.3,.7,.3,1) backwards}
 .gaten{position:absolute;left:0;right:0;bottom:-6px;padding:0 8px;display:flex;justify-content:space-between}
 .gaten i{width:12px;height:12px;border-radius:50%;background:var(--gat)}
 
@@ -68,35 +69,35 @@ h1{font-size:72px;font-size:clamp(52px,min(21.4vw,17svh - 41px),84px);line-heigh
 /* Contact opslaan blijft altijd in beeld. Op lage schermen schuift alleen de tweede rij onder de rand, zodat het stempel vrij blijft. */
 .vast{position:sticky;bottom:12px;bottom:clamp(-64px,100svh - 653px,12px);z-index:2;margin-top:20px;background:var(--geel);box-shadow:0 0 0 8px var(--geel)}
 .knoppen>.breed{grid-column:1/-1;flex-direction:column;line-height:1.2}
-.breed small{font-size:15px;line-height:1.2;font-weight:500}
+.breed small{font-size:0.9375rem;line-height:1.2;font-weight:500}
 .slotje{margin-right:8px}
 .alleen-lezer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .portfolio{margin-top:22px}
-.portfolio .benieuwd{margin:0 0 8px;font-size:22px;line-height:1.2;font-weight:700;text-align:left}
+.portfolio .benieuwd{margin:0 0 8px;font-size:1.375rem;line-height:1.2;font-weight:700;text-align:left}
 .portfolio a{position:relative;min-height:56px;padding:4px 48px;text-align:center;display:flex;align-items:center;justify-content:center;border:2px solid var(--inkt);background:transparent;color:var(--inkt);text-decoration:none}
 .portfolio svg{position:absolute;right:18px;transition:transform .15s}
 .portfolio a:active{background:var(--inkt);color:#fff}
-.portfolio p{margin:8px 0 0;font-size:15px;line-height:1.333;text-align:center}
+.portfolio p{margin:8px 0 0;font-size:0.9375rem;line-height:1.333;text-align:center}
 main[data-portfolio="open"] .besloten,main[data-portfolio="uit"] :is(.portfolio,.naar-portfolio){display:none}
 main[data-portfolio="uit"] .vast .linkedin{grid-column:1/-1}
 @media (hover:hover){.portfolio a:hover{background:var(--inkt);color:#fff}.portfolio a:hover svg{transform:translateX(4px)}}
-.hulp{margin:12px 0 0;font-size:16px;line-height:1.375;font-weight:500;text-align:center}
+.hulp{margin:12px 0 0;font-size:1rem;line-height:1.375;font-weight:500;text-align:center}
 
 .vraagdeel{padding-top:38px;padding-bottom:28px}
 .vragen{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.vragen button{min-height:52px;padding:4px 8px;font-size:17px;border:1.5px solid #7B848B;background:transparent;color:#fff}
+.vragen button{min-height:52px;padding:4px 8px;font-size:1.0625rem;border:1.5px solid #7B848B;background:transparent;color:#fff}
 .vragen button[aria-checked=true]{border-color:var(--geel);background:var(--geel);color:var(--inkt)}
-.sql{margin:14px 10px 0;background:#050607;border-radius:6px;padding:12px 14px;font:400 13px/1.6 Mono,ui-monospace,Menlo,monospace;white-space:pre-wrap}
+.sql{margin:14px 10px 0;background:#050607;border-radius:6px;padding:12px 14px;font:400 0.8125rem/1.6 Mono,ui-monospace,Menlo,monospace;white-space:pre-wrap}
 .sql b{color:var(--geel);font-weight:600}
 .gleuf{margin-top:20px;height:10px;border-radius:5px;background:#3A4046}
 .uitvoer{margin:-5px 10px 0;overflow:hidden}
 .antwoord{position:relative;background:#fff;color:var(--inkt);padding:22px 18px 24px;transform:translateY(0);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .antwoord.weg{transform:translateY(-110%)}
-.antwoord h3{font-size:22px;line-height:1.12;word-spacing:3px}
+.antwoord h3{font-size:1.375rem;line-height:1.12;word-spacing:3px}
 .antwoord .rijen{margin:12px 0 0}
 .antwoord .rij>:first-child{flex-basis:5.2em}.antwoord .rij{padding:9px 0;line-height:1.375}
 
-a.vraagmail{margin-top:14px;min-height:56px;display:flex;align-items:center;justify-content:center;background:var(--geel);color:var(--inkt);text-decoration:none;font-size:24px;font-weight:700}
+a.vraagmail{margin-top:14px;min-height:56px;display:flex;align-items:center;justify-content:center;background:var(--geel);color:var(--inkt);text-decoration:none;font-size:1.5rem;font-weight:700}
 a.vraagmail[hidden]{display:none}
 .vraagmail:active{opacity:.75}
 .donker :focus-visible{outline-color:#fff}
@@ -104,34 +105,36 @@ a.vraagmail[hidden]{display:none}
 .werk>svg{display:block;width:100%;height:auto;margin-top:10px;font-family:Tekst,"Arial Narrow",Arial,sans-serif}
 .pak{transition:transform .45s ease-in-out}
 .stations{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
-.stations button{flex:1 1 auto;min-height:56px;padding:0 6px;background:#fff;color:var(--inkt);font-size:16px;font-weight:700;white-space:nowrap}
+.stations button{flex:1 1 auto;min-height:56px;padding:0 6px;background:#fff;color:var(--inkt);font-size:1rem;font-weight:700;white-space:nowrap}
 .stations button{display:grid;justify-items:center;align-content:center;gap:3px}
-.stations i{display:grid;place-items:center;width:1.45em;height:1.45em;border:1.5px solid currentColor;border-radius:50%;font-size:14px;font-style:normal;line-height:1}
+.stations i{display:grid;place-items:center;width:1.45em;height:1.45em;border:1.5px solid currentColor;border-radius:50%;font-size:0.875rem;font-style:normal;line-height:1}
 .stations button[aria-checked=true]{background:var(--inkt);color:#fff}
 .nr circle{fill:#fff;stroke:#15181A;stroke-width:0}.nr text{fill:#15181A}
 .nr.actief circle{fill:#15181A;stroke:#fff;stroke-width:2.5}.nr.actief text{fill:#fff}
-.uitleg{margin:14px 0 0;min-height:76px;font-size:17px;line-height:1.412;text-wrap:pretty}
-.uitleg b{display:block;font-size:22px;font-weight:700}
+.uitleg{margin:14px 0 0;min-height:76px;font-size:1.0625rem;line-height:1.412;text-wrap:pretty}
+.uitleg b{display:block;font-size:1.375rem;font-weight:700}
 .werk .knoppen{margin-top:20px}
 
 /* De bon rolt van boven af uit; de naam is vanaf het eerste beeld zichtbaar. Daarna landt het stempel. Samen 0,9 seconde. */
 @keyframes rol{from{clip-path:inset(0 -40px 58% -40px)}to{clip-path:inset(0 -40px -12px -40px)}}
 @keyframes stempel{from{transform:rotate(-9deg) scale(1.8);opacity:0}}
-@media (min-width:600px){.kolom{max-width:484px}.belofte{font-size:22px;line-height:1.136}}
-@media (max-width:389px){.belofte{font-size:18px;line-height:1.167}}
+@media (min-width:600px){.kolom{max-width:484px}.belofte{font-size:1.375rem;line-height:1.136}}
+@media (max-width:389px){.belofte{font-size:1.125rem;line-height:1.167}}
 @media (max-width:374px){.bon .rij{column-gap:8px}.bon .rij>:first-child{flex-basis:5.4em}.stations{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.stations button{grid-column:span 2}.stations button:nth-child(n+4){grid-column:span 3}}
-@media (max-width:359px){.uitleg{min-height:100px}h1{font-size:52px}.naam img{width:92px}h2{font-size:36px;line-height:1.056}.oplagetekst{display:none}.breed small{font-size:14px}}
+@media (max-width:359px){.uitleg{min-height:100px}h1{font-size:3.25rem}.naam img{width:92px}h2{font-size:2.25rem;line-height:1.056}.oplagetekst{display:none}.breed small{font-size:0.875rem}}
+/* Liggende telefoon: de knoppen staan gewoon onder de bon, anders bedekken ze hem. */
+@media (max-height:480px){.vast{position:static}}
 /* Laptop: links de bon, rechts de vragen, daaronder de fabriek over de volle breedte */
 @media (min-width:1000px){
 main{display:grid;grid-template-columns:1fr 1fr}main>:last-child{grid-column:1/-1}
 .kolom{max-width:532px;padding:0 24px}.eerste{padding-bottom:32px}
-.bon{padding:20px 32px 24px}h1{font-size:104px;font-size:clamp(64px,22svh - 72px,104px)}.naam img{width:132px;width:clamp(108px,17svh,140px)}
-.belofte{font-size:24px;line-height:1.2}.bon .rij{font-size:18px}.waar input{font-size:18px}.waaruitleg{font-size:16px}.stempel{margin-right:-44px}
-.vraagdeel{padding-top:48px;padding-bottom:48px}h2{font-size:56px;line-height:1}
-.antwoord{padding:24px 24px 32px}.antwoord h3{font-size:26px}.antwoord .rij{font-size:18px}.sql{font-size:16px;padding:16px}
+.bon{padding:20px 32px 24px}h1{font-size:6.5rem;font-size:clamp(64px,22svh - 72px,104px)}.naam img{width:132px;width:clamp(108px,17svh,140px)}
+.belofte{font-size:1.5rem;line-height:1.2}.bon .rij{font-size:1.125rem}.waar input{font-size:1.125rem}.waaruitleg{font-size:1rem}.stempel{margin-right:-44px}
+.vraagdeel{padding-top:48px;padding-bottom:48px}h2{font-size:3.5rem;line-height:1}
+.antwoord{padding:24px 24px 32px}.antwoord h3{font-size:1.625rem}.antwoord .rij{font-size:1.125rem}.sql{font-size:1rem;padding:16px}
 .werk{max-width:1160px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-content:center;column-gap:72px;padding-top:72px;padding-bottom:72px}
 .werk>*{grid-column:2}.werk>svg{grid-column:1;grid-row:1/7;align-self:center;margin:0}.stations{margin-top:24px}
-.uitleg{min-height:0;font-size:19px}.uitleg b{font-size:22px}
+.uitleg{min-height:0;font-size:1.1875rem}.uitleg b{font-size:1.375rem}
 }
 @media (prefers-reduced-motion:reduce){.bon,.stempel{animation:none}.antwoord,.pak,.portfolio svg{transition:none}}
 </style>
@@ -147,7 +150,7 @@ main{display:grid;grid-template-columns:1fr 1fr}main>:last-child{grid-column:1/-
 <p class="belofte">Ik help productieteams zien waar werk vastloopt en bouw dashboards en <span class="heel">AI-tools</span> waarmee ze kunnen bijsturen.</p>
 <div class="rijen">
 <div class="rij"><span>Functie</span><b>Operational Data &amp; AI Solutions Analyst</b></div>
-<div class="rij"><span>Werkgever</span><b>Simian B.V., Westerbroek</b></div>
+<div class="rij"><span>Werkgever</span><b>Drukkerij Simian, Westerbroek</b></div>
 <div class="rij"><span>Gesproken op</span><b id="wanneer">vandaag</b></div>
 <div class="rij waar"><label for="waar">Waar</label><span class="plek"><input id="waar" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="Vul zelf in" aria-describedby="waaruitleg"><button type="button" id="locatie" aria-label="Gebruik mijn locatie"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 15C7 15 13 10.2 13 6.5A6 6 0 0 0 1 6.5C1 10.2 7 15 7 15Z"></path><circle cx="7" cy="6.5" r="1.9"></circle></svg><span>Locatie</span></button></span></div>
 <p class="waaruitleg" id="waaruitleg" role="status">Optioneel. Komt in de notitie bij mijn contact.</p>
@@ -155,6 +158,7 @@ main{display:grid;grid-template-columns:1fr 1fr}main>:last-child{grid-column:1/-
 <div class="onder"><span class="oplage"><span class="kleuren" aria-hidden="true"><i style="background:#00AEEF"></i><i style="background:#EC008C"></i><i style="background:#FFF200"></i><i style="background:#15181A"></i></span><span class="oplagetekst">Oplage 1, speciaal voor jou</span></span><span class="stempel">Akkoord</span></div>
 <div class="gaten" style="--gat:#F0B400" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
+<p class="alleen-lezer" id="opgeslagen" role="status"></p>
 <div class="knoppen vast">
 <a class="knop vol breed" href="contact/Stijn-Groen.vcf" data-opslaan>Contact opslaan<small class="hulp-kort"></small></a>
 <a class="knop linkedin" href="https://www.linkedin.com/in/-stijn-groen-" rel="noopener">LinkedIn</a>
@@ -235,35 +239,37 @@ main{display:grid;grid-template-columns:1fr 1fr}main>:last-child{grid-column:1/-
   const uitlegWaar = $('waaruitleg'), uitlegVast = uitlegWaar.textContent;
   let uitgelegd = false;
   const rustig = () => { pinTekst.textContent = 'Locatie'; pin.disabled = false; uitgelegd = false; uitlegWaar.textContent = uitlegVast; };
-  const mislukt = (reden) => { if (veld.value) return; rustig(); veld.placeholder = reden + ', typ zelf'; pin.hidden = true; };
+  // De reden komt in de meldingsregel. Alleen wie zelf op Locatie tikte, krijgt de cursor in het veld.
+  let zelfGevraagd = false;
+  const mislukt = (reden) => { if (veld.value) return; rustig(); veld.placeholder = 'Vul zelf in'; pin.hidden = true; uitlegWaar.textContent = reden + ' Typ de plaats zelf in.'; if (zelfGevraagd) veld.focus({ preventScroll: true }); zelfGevraagd = false; };
   const zoekPlaats = async (p) => {
     try {
       // Afgerond op ongeveer 100 meter: genoeg voor de plaatsnaam.
       const r = await fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse?type=woonplaats&rows=1&fl=woonplaatsnaam,afstand&lat=' + p.coords.latitude.toFixed(3) + '&lon=' + p.coords.longitude.toFixed(3));
       const plaats = (await r.json()).response.docs[0];
-      if (!plaats || plaats.afstand > 1000) return mislukt('Buiten Nederland');
+      if (!plaats || plaats.afstand > 1000) return mislukt('Je locatie ligt buiten Nederland.');
       if (!veld.value) { gevonden = plaats.woonplaatsnaam; veld.value = gevonden; }
       rustig(); toonPin();
-    } catch (e) { mislukt('Geen verbinding'); }
+    } catch (e) { mislukt('Geen verbinding met de kaartdienst.'); }
   };
   const vulPlek = () => {
     pin.disabled = true; pinTekst.textContent = 'Zoeken'; veld.placeholder = '';
     // Sommige iPhones geven nooit antwoord. Komt de locatie later alsnog, dan wordt hij gewoon ingevuld.
-    const wacht = setTimeout(() => mislukt('Geen antwoord'), 15000);
+    const wacht = setTimeout(() => mislukt('Je telefoon geeft geen locatie door.'), 15000);
     const klaar = (doe) => (x) => { clearTimeout(wacht); doe(x); };
     const vraag = (precies, fout) => navigator.geolocation.getCurrentPosition(klaar(zoekPlaats), fout, { enableHighAccuracy: precies, timeout: 10000, maximumAge: 600000 });
-    const einde = klaar((e) => mislukt(e.code === 1 ? 'Geblokkeerd' : 'Geen signaal'));
+    const einde = klaar((e) => mislukt(e.code === 1 ? 'De locatie is geblokkeerd.' : 'Geen signaal voor je locatie.'));
     vraag(false, (e) => { if (e.code === 1) einde(e); else vraag(true, einde); });
   };
   // Terug uit Instellingen: opnieuw kunnen proberen.
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !pin.disabled) toonPin(); });
   // Eerst vertellen wat er met de locatie gebeurt, pas bij de tweede tik vraagt de telefoon om toestemming.
   pin.addEventListener('click', () => {
-    if (uitgelegd) { vulPlek(); return; }
+    if (uitgelegd) { zelfGevraagd = true; vulPlek(); return; }
     uitgelegd = true; pinTekst.textContent = 'Ga door';
     uitlegWaar.textContent = 'Alleen je plaatsnaam wordt ingevuld. PDOK, de kaartdienst van de overheid, zoekt die op.';
   });
-  veld.addEventListener('input', () => { if (uitgelegd && !pin.disabled) rustig(); toonPin(); });
+  veld.addEventListener('input', () => { if (!pin.disabled) rustig(); toonPin(); });
   veld.addEventListener('keydown', (e) => { if (e.key === 'Enter') veld.blur(); });
   const vooraf = (new URLSearchParams(location.search).get('waar') || '').trim().slice(0, 80);
   if (vooraf) { gevonden = vooraf; veld.value = vooraf; }
@@ -306,6 +312,12 @@ main{display:grid;grid-template-columns:1fr 1fr}main>:last-child{grid-column:1/-
   document.querySelectorAll('.hulp').forEach((p) => { p.textContent = hulp; });
   // Korte versie in de knop zelf, zodat de uitleg ook op een kleine telefoon in beeld staat.
   document.querySelectorAll('.hulp-kort').forEach((p) => { p.textContent = hulp.replace(' en bevestig', '').replace(' om mij toe te voegen', ''); });
+  // Na de tik: zeg wat de volgende stap is. De browser vertelt niet of het contact echt is opgeslagen.
+  const daarna = /iPhone|iPad|iPod/.test(apparaat) ? 'Kies nu onderaan voor een nieuw contact.' : 'Bestand klaar. Open het bij je downloads.';
+  document.querySelectorAll('[data-opslaan]').forEach((knop) => knop.addEventListener('click', () => {
+    document.querySelectorAll('.hulp,.hulp-kort').forEach((p) => { p.textContent = daarna; });
+    $('opgeslagen').textContent = daarna;
+  }));
   $('bel').href = 'tel:' + tel;
   $('mail').href = $('vraagmail').href = 'mailto:' + mail;
 
