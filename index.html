@@ -180,20 +180,29 @@ h1{font-size:62px;line-height:56px;letter-spacing:-2px}
   const veld = $('waar'), pin = $('locatie'), pinTekst = pin.querySelector('span');
   let gevonden = '';
   const toonPin = () => { pin.hidden = !!veld.value || !navigator.geolocation; };
-  const mislukt = () => { veld.placeholder = 'Typ de plek zelf'; pinTekst.textContent = 'Locatie'; pin.disabled = false; pin.hidden = true; };
-  const vulPlek = () => {
-    pin.disabled = true; pinTekst.textContent = 'Zoeken';
-    navigator.geolocation.getCurrentPosition(async (p) => {
-      try {
-        // Afgerond op ongeveer 100 meter: genoeg voor de plaatsnaam.
-        const r = await fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse?type=woonplaats&rows=1&fl=woonplaatsnaam,afstand&lat=' + p.coords.latitude.toFixed(3) + '&lon=' + p.coords.longitude.toFixed(3), { signal: AbortSignal.timeout(8000) });
-        const plaats = (await r.json()).response.docs[0];
-        if (!plaats || plaats.afstand > 1000) return mislukt();
-        if (!veld.value) { gevonden = plaats.woonplaatsnaam; veld.value = gevonden; }
-        pinTekst.textContent = 'Locatie'; pin.disabled = false; toonPin();
-      } catch (e) { mislukt(); }
-    }, mislukt, { timeout: 12000, maximumAge: 600000 });
+  const rustig = () => { pinTekst.textContent = 'Locatie'; pin.disabled = false; };
+  const mislukt = (reden) => { if (veld.value) return; rustig(); veld.placeholder = reden + ', typ zelf'; pin.hidden = true; };
+  const zoekPlaats = async (p) => {
+    try {
+      // Afgerond op ongeveer 100 meter: genoeg voor de plaatsnaam.
+      const r = await fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse?type=woonplaats&rows=1&fl=woonplaatsnaam,afstand&lat=' + p.coords.latitude.toFixed(3) + '&lon=' + p.coords.longitude.toFixed(3));
+      const plaats = (await r.json()).response.docs[0];
+      if (!plaats || plaats.afstand > 1000) return mislukt('Buiten Nederland');
+      if (!veld.value) { gevonden = plaats.woonplaatsnaam; veld.value = gevonden; }
+      rustig(); toonPin();
+    } catch (e) { mislukt('Geen verbinding'); }
   };
+  const vulPlek = () => {
+    pin.disabled = true; pinTekst.textContent = 'Zoeken'; veld.placeholder = '';
+    // Sommige iPhones geven nooit antwoord. Komt de locatie later alsnog, dan wordt hij gewoon ingevuld.
+    const wacht = setTimeout(() => mislukt('Geen antwoord'), 15000);
+    const klaar = (doe) => (x) => { clearTimeout(wacht); doe(x); };
+    const vraag = (precies, fout) => navigator.geolocation.getCurrentPosition(klaar(zoekPlaats), fout, { enableHighAccuracy: precies, timeout: 10000, maximumAge: 600000 });
+    const einde = klaar((e) => mislukt(e.code === 1 ? 'Geblokkeerd' : 'Geen signaal'));
+    vraag(false, (e) => { if (e.code === 1) einde(e); else vraag(true, einde); });
+  };
+  // Terug uit Instellingen: opnieuw kunnen proberen.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !pin.disabled) toonPin(); });
   pin.addEventListener('click', vulPlek);
   veld.addEventListener('input', toonPin);
   veld.addEventListener('keydown', (e) => { if (e.key === 'Enter') veld.blur(); });
