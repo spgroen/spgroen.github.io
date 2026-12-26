@@ -23,7 +23,7 @@ html{background:var(--geel);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;font-family:Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:var(--geel);overflow-x:hidden}
 .kolom{max-width:430px;margin:0 auto;padding:0 16px}
 h1,h2,h3{margin:0;font-family:Kop,"Arial Narrow",Arial,sans-serif;font-weight:800}
-h2{font-size:42px;line-height:43px;word-spacing:2px}
+h2{font-size:42px;line-height:1.024;word-spacing:2px}
 button,a.knop{font:600 18px Tekst,"Arial Narrow",Arial,sans-serif;border:0;border-radius:6px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--inkt);outline-offset:2px}
 .geel{background:var(--geel)}
@@ -34,66 +34,67 @@ section{overflow-x:clip}
 .eerste{padding-bottom:26px}
 .bon{position:relative;background:#fff;padding:14px 16px 16px;animation:rol .6s cubic-bezier(.3,.7,.3,1)}
 .boven{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600}
-.naam{margin-top:8px;display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.naam{margin-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
 h1{font-size:72px;font-size:clamp(52px,min(21.4vw,17svh - 41px),84px);line-height:.905;letter-spacing:-.032em}
 .naam img{width:108px;width:clamp(92px,15svh + 9px,108px);height:auto;aspect-ratio:1;margin-top:4px;border-radius:50%;object-fit:cover;flex:none}
-.belofte{margin:10px 0 0;font-size:20px;line-height:23px;font-weight:700;letter-spacing:-.1px;text-wrap:balance}
-.heel{white-space:nowrap}
-.rij{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;padding:5px 0;border-top:1px solid var(--lijn);font-size:16px;line-height:21px}
+.belofte{margin:10px 0 0;font-size:20px;line-height:1.15;font-weight:700;letter-spacing:-.1px;text-wrap:balance}
+.heel{display:inline-block}
+.rij{display:flex;flex-wrap:wrap;column-gap:10px;padding:5px 0;border-top:1px solid var(--lijn);font-size:16px;line-height:1.312}
+.rij>:first-child{flex:0 0 6.5em}.rij>:last-child{flex:1 1 8.4em;min-width:0}
 .rij b{font-weight:600}
 .bon .rijen{margin:10px 0 0}
 .waar{padding:0;align-items:center}
-.waaruitleg{margin:-4px 0 0;padding-bottom:7px;border-bottom:1px solid var(--lijn);font-size:15px;line-height:19px;color:#4A5156}
-.waar input{height:44px;width:100%;min-width:0;border:0;padding:0;border-radius:0;font:600 16px Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:none;-webkit-appearance:none;appearance:none}
+.waaruitleg{margin:-4px 0 0;padding-bottom:7px;border-bottom:1px solid var(--lijn);font-size:15px;line-height:1.267;color:#4A5156}
+.waar input{min-height:44px;width:100%;min-width:0;border:0;padding:0;border-radius:0;font:600 16px Tekst,"Arial Narrow",Arial,sans-serif;color:var(--inkt);background:none;-webkit-appearance:none;appearance:none}
 .plek{display:flex;align-items:center;gap:6px;min-width:0}
 .plek input{flex:1}
 #locatie{flex:none;height:44px;padding:0;background:none;color:var(--inkt);font-size:15px;display:flex;align-items:center}
 #locatie[hidden]{display:none}
 #locatie svg{margin-right:-18px;position:relative;left:6px}
-#locatie span{background:#E9ECEE;border-radius:6px;padding:6px 10px 6px 30px;line-height:20px}
+#locatie span{background:#E9ECEE;border-radius:6px;padding:6px 10px 6px 30px;line-height:1.333}
 #locatie:active span{background:#D5DADD}
 .waar input::placeholder{color:#5D6468;opacity:1}
-.onder{margin-top:8px;height:52px;display:flex;align-items:center;justify-content:space-between}
-.oplage{display:grid;gap:4px;font-size:16px;line-height:20px;white-space:nowrap}
+.onder{margin-top:8px;min-height:52px;gap:0 8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.oplage{display:grid;gap:4px;font-size:16px;line-height:1.25;white-space:nowrap}
 .kleuren{display:flex}.kleuren i{width:20px;height:20px}
-.stempel{transform:rotate(-9deg);border:3px solid #C4006F;border-radius:6px;color:#C4006F;padding:4px 12px;margin-right:-24px;font-size:30px;line-height:34px;font-weight:700;animation:stempel .35s .55s cubic-bezier(.3,.7,.3,1) backwards}
+.stempel{transform:rotate(-9deg);border:3px solid #C4006F;border-radius:6px;color:#C4006F;padding:4px 12px;margin-right:-24px;font-size:30px;line-height:1.133;font-weight:700;animation:stempel .35s .55s cubic-bezier(.3,.7,.3,1) backwards}
 .gaten{position:absolute;left:0;right:0;bottom:-6px;padding:0 8px;display:flex;justify-content:space-between}
 .gaten i{width:12px;height:12px;border-radius:50%;background:var(--gat)}
 
 .knoppen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.knoppen>*{height:56px;display:flex;align-items:center;justify-content:center;text-decoration:none;background:#fff;color:var(--inkt)}
+.knoppen>*{min-height:56px;padding:4px 8px;text-align:center;display:flex;align-items:center;justify-content:center;text-decoration:none;background:#fff;color:var(--inkt)}
 .knoppen>.vol{background:var(--inkt);color:#fff}
 .knoppen>*:active{opacity:.75}
 /* Contact opslaan blijft altijd in beeld. Op lage schermen schuift alleen de tweede rij onder de rand, zodat het stempel vrij blijft. */
 .vast{position:sticky;bottom:12px;bottom:clamp(-64px,100svh - 653px,12px);z-index:2;margin-top:20px;background:var(--geel);box-shadow:0 0 0 8px var(--geel)}
-.knoppen>.breed{grid-column:1/-1;flex-direction:column;line-height:22px}
-.breed small{font-size:15px;line-height:18px;font-weight:500}
+.knoppen>.breed{grid-column:1/-1;flex-direction:column;line-height:1.2}
+.breed small{font-size:15px;line-height:1.2;font-weight:500}
 .slotje{margin-right:8px}
 .alleen-lezer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .portfolio{margin-top:22px}
-.portfolio .benieuwd{margin:0 0 10px;font-size:20px;line-height:24px;font-weight:700;text-align:left}
-.portfolio a{position:relative;height:56px;display:flex;align-items:center;justify-content:center;border:2px solid var(--inkt);background:transparent;color:var(--inkt);text-decoration:none}
+.portfolio .benieuwd{margin:0 0 10px;font-size:20px;line-height:1.2;font-weight:700;text-align:left}
+.portfolio a{position:relative;min-height:56px;padding:4px 48px;text-align:center;display:flex;align-items:center;justify-content:center;border:2px solid var(--inkt);background:transparent;color:var(--inkt);text-decoration:none}
 .portfolio svg{position:absolute;right:18px;transition:transform .15s}
 .portfolio a:active{background:var(--inkt);color:#fff}
-.portfolio p{margin:8px 0 0;font-size:15px;line-height:20px;text-align:center}
+.portfolio p{margin:8px 0 0;font-size:15px;line-height:1.333;text-align:center}
 main[data-portfolio="open"] .besloten,main[data-portfolio="uit"] :is(.portfolio,.naar-portfolio){display:none}
 main[data-portfolio="uit"] .vast .linkedin{grid-column:1/-1}
 @media (hover:hover){.portfolio a:hover{background:var(--inkt);color:#fff}.portfolio a:hover svg{transform:translateX(4px)}}
-.hulp{margin:12px 0 0;font-size:16px;line-height:22px;font-weight:500;text-align:center}
+.hulp{margin:12px 0 0;font-size:16px;line-height:1.375;font-weight:500;text-align:center}
 
 .vraagdeel{padding-top:38px;padding-bottom:28px}
 .vragen{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .vragen button{min-height:52px;padding:4px 8px;font-size:17px;border:1.5px solid #7B848B;background:transparent;color:#fff}
-.vragen button[aria-pressed=true]{border-color:var(--geel);background:var(--geel);color:var(--inkt)}
-.sql{margin:16px 0 0;background:#050607;border-radius:6px;padding:14px 16px;min-height:100px;font:400 15px/24px Mono,ui-monospace,Menlo,monospace;white-space:pre-wrap}
+.vragen button[aria-checked=true]{border-color:var(--geel);background:var(--geel);color:var(--inkt)}
+.sql{margin:14px 10px 0;background:#050607;border-radius:6px;padding:12px 14px;font:400 13px/1.6 Mono,ui-monospace,Menlo,monospace;white-space:pre-wrap}
 .sql b{color:var(--geel);font-weight:600}
 .gleuf{margin-top:20px;height:10px;border-radius:5px;background:#3A4046}
 .uitvoer{margin:-5px 10px 0;overflow:hidden}
 .antwoord{position:relative;background:#fff;color:var(--inkt);padding:22px 18px 24px;transform:translateY(0);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .antwoord.weg{transform:translateY(-110%)}
-.antwoord h3{font-size:25px;line-height:28px;word-spacing:3px}
+.antwoord h3{font-size:25px;line-height:1.12;word-spacing:3px}
 .antwoord .rijen{margin:12px 0 0}
-.antwoord .rij{grid-template-columns:82px minmax(0,1fr);padding:9px 0;line-height:22px}
+.antwoord .rij>:first-child{flex-basis:5.2em}.antwoord .rij{padding:9px 0;line-height:1.375}
 
 a.vraagmail{margin-top:14px;min-height:56px;display:flex;align-items:center;justify-content:center;background:var(--geel);color:var(--inkt);text-decoration:none;font-size:24px;font-weight:700}
 a.vraagmail[hidden]{display:none}
@@ -102,22 +103,24 @@ a.vraagmail[hidden]{display:none}
 .werk{padding-top:38px;padding-bottom:max(28px,env(safe-area-inset-bottom))}
 .werk>svg{display:block;width:100%;height:auto;margin-top:10px;font-family:Tekst,"Arial Narrow",Arial,sans-serif}
 .pak{transition:transform .45s ease-in-out}
-.stations{margin-top:12px;display:flex;gap:6px}
-.stations button{flex:1 1 auto;height:46px;padding:0 6px;background:#fff;color:var(--inkt);font-size:16px;font-weight:700;white-space:nowrap}
-.stations button[aria-pressed=true]{background:var(--inkt);color:#fff}
+.stations{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.stations button{flex:1 1 auto;min-height:56px;padding:0 6px;background:#fff;color:var(--inkt);font-size:16px;font-weight:700;white-space:nowrap}
+.stations button{display:grid;justify-items:center;align-content:center;gap:3px}
+.stations i{display:grid;place-items:center;width:1.45em;height:1.45em;border:1.5px solid currentColor;border-radius:50%;font-size:14px;font-style:normal;line-height:1}
+.stations button[aria-checked=true]{background:var(--inkt);color:#fff}
 .nr circle{fill:#fff;stroke:#15181A;stroke-width:0}.nr text{fill:#15181A}
 .nr.actief circle{fill:#15181A;stroke:#fff;stroke-width:2.5}.nr.actief text{fill:#fff}
-.uitleg{margin:14px 0 0;min-height:76px;font-size:17px;line-height:24px;text-wrap:pretty}
+.uitleg{margin:14px 0 0;min-height:76px;font-size:17px;line-height:1.412;text-wrap:pretty}
 .uitleg b{display:block;font-size:20px;font-weight:700}
 .werk .knoppen{margin-top:20px}
 
 /* De bon rolt van boven af uit; de naam is vanaf het eerste beeld zichtbaar. Daarna landt het stempel. Samen 0,9 seconde. */
 @keyframes rol{from{clip-path:inset(0 -40px 58% -40px)}to{clip-path:inset(0 -40px -12px -40px)}}
 @keyframes stempel{from{transform:rotate(-9deg) scale(1.8);opacity:0}}
-@media (min-width:600px){.kolom{max-width:484px}.belofte{font-size:22px;line-height:25px}}
-@media (max-width:389px){.belofte{font-size:18px;line-height:21px}}
-@media (max-width:374px){.bon .rij{grid-template-columns:86px minmax(0,1fr);gap:8px}.stations{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.stations button{grid-column:span 2}.stations button:nth-child(n+4){grid-column:span 3}}
-@media (max-width:359px){.uitleg{min-height:100px}h1{font-size:52px}.naam img{width:92px}h2{font-size:36px;line-height:38px}.sql{font-size:13px}.oplagetekst{display:none}.breed small{font-size:14px}}
+@media (min-width:600px){.kolom{max-width:484px}.belofte{font-size:22px;line-height:1.136}}
+@media (max-width:389px){.belofte{font-size:18px;line-height:1.167}}
+@media (max-width:374px){.bon .rij{column-gap:8px}.bon .rij>:first-child{flex-basis:5.4em}.stations{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.stations button{grid-column:span 2}.stations button:nth-child(n+4){grid-column:span 3}}
+@media (max-width:359px){.uitleg{min-height:100px}h1{font-size:52px}.naam img{width:92px}h2{font-size:36px;line-height:1.056}.oplagetekst{display:none}.breed small{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.bon,.stempel{animation:none}.antwoord,.pak,.portfolio svg{transition:none}}
 </style>
 </head>
@@ -151,8 +154,7 @@ a.vraagmail[hidden]{display:none}
 <section class="donker" aria-labelledby="kop-vraag">
 <div class="kolom vraagdeel">
 <h2 id="kop-vraag">Stel me een vraag</h2>
-<div class="vragen" id="vragen"></div>
-<p class="sql" id="sql"></p>
+<div class="vragen" id="vragen" role="radiogroup" aria-labelledby="kop-vraag"></div>
 <div class="gleuf"></div>
 <div class="uitvoer" id="uitvoer" aria-live="polite">
 <div class="antwoord" id="antwoord">
@@ -162,6 +164,7 @@ a.vraagmail[hidden]{display:none}
 </div>
 </div>
 <a class="knop vraagmail" id="vraagmail" hidden>Mail me je vraag</a>
+<p class="sql" id="sql"></p>
 </div>
 </section>
 
@@ -169,7 +172,7 @@ a.vraagmail[hidden]{display:none}
 <div class="kolom werk">
 <h2 id="kop-werk">Zo werk ik, van data <span class="heel">naar impact</span></h2>
 <svg role="img" aria-label="Kleine fabriekshal met vijf stations langs een lopende band" viewBox="14 0 362 280"><polygon points="18.5,149.0 243.5,279.0 243.5,271.1 18.5,141.2" fill="#A9BDCB"></polygon><polygon points="371.5,205.0 243.5,279.0 243.5,271.1 371.5,197.2" fill="#8FA7B7"></polygon><polygon points="146.5,67.3 371.5,197.2 243.5,271.1 18.5,141.2" fill="#F4F8FA"></polygon><line x1="165.9" y1="85.2" x2="49.5" y2="152.4" stroke="#DCE6EC" stroke-width="1"></line><line x1="185.3" y1="96.4" x2="68.9" y2="163.6" stroke="#DCE6EC" stroke-width="1"></line><line x1="204.7" y1="107.6" x2="88.3" y2="174.8" stroke="#DCE6EC" stroke-width="1"></line><line x1="224.1" y1="118.8" x2="107.7" y2="186.0" stroke="#DCE6EC" stroke-width="1"></line><line x1="243.5" y1="130.0" x2="127.1" y2="197.2" stroke="#DCE6EC" stroke-width="1"></line><line x1="262.9" y1="141.2" x2="146.5" y2="208.4" stroke="#DCE6EC" stroke-width="1"></line><line x1="282.3" y1="152.4" x2="165.9" y2="219.6" stroke="#DCE6EC" stroke-width="1"></line><line x1="301.7" y1="163.6" x2="185.3" y2="230.8" stroke="#DCE6EC" stroke-width="1"></line><line x1="321.1" y1="174.8" x2="204.7" y2="242.0" stroke="#DCE6EC" stroke-width="1"></line><line x1="340.5" y1="186.0" x2="224.1" y2="253.2" stroke="#DCE6EC" stroke-width="1"></line><polygon points="111.6,105.4 140.7,122.2 140.7,68.4 111.6,51.6" fill="#0093C9"></polygon><polygon points="173.7,103.1 140.7,122.2 140.7,68.4 173.7,49.4" fill="#00678F"></polygon><polygon points="144.6,32.6 173.7,49.4 140.7,68.4 111.6,51.6" fill="#4CC8F2"></polygon><polygon points="115.5,98.6 136.8,111.0 136.8,103.8 115.5,91.5" fill="#D6F2FC"></polygon><polygon points="115.5,86.3 136.8,98.6 136.8,91.5 115.5,79.2" fill="#D6F2FC"></polygon><polygon points="115.5,74.0 136.8,86.3 136.8,79.2 115.5,66.8" fill="#D6F2FC"></polygon><polygon points="154.3,130.0 183.4,146.8 183.4,108.7 154.3,91.9" fill="#D5E0E8"></polygon><polygon points="216.3,127.8 183.4,146.8 183.4,108.7 216.3,89.7" fill="#B4C6D3"></polygon><polygon points="187.2,72.9 216.3,89.7 183.4,108.7 154.3,91.9" fill="#FFFFFF"></polygon><polygon points="158.1,126.6 163.0,129.4 163.0,120.5 158.1,117.7" fill="#D1007C"></polygon><polygon points="165.9,131.1 170.8,133.9 170.8,118.2 165.9,115.4" fill="#D1007C"></polygon><polygon points="173.7,135.6 178.5,138.4 178.5,114.9 173.7,112.1" fill="#D1007C"></polygon><polygon points="196.9,154.6 226.0,171.4 226.0,106.5 196.9,89.7" fill="#D1007C"></polygon><polygon points="259.0,152.4 226.0,171.4 226.0,106.5 259.0,87.4" fill="#98005A"></polygon><polygon points="229.9,70.6 259.0,87.4 226.0,106.5 196.9,89.7" fill="#F25BAF"></polygon><polygon points="200.8,136.7 222.2,149.0 222.2,117.7 200.8,105.4" fill="#FFFFFF"></polygon><polygon points="203.7,117.1 219.2,126.1 219.2,121.6 203.7,112.6" fill="#24313B"></polygon><polygon points="203.7,127.2 213.4,132.8 213.4,128.3 203.7,122.7" fill="#24313B"></polygon><polygon points="234.8,88.0 241.6,91.9 241.6,71.8 234.8,67.8" fill="#34444F"></polygon><polygon points="248.3,88.0 241.6,91.9 241.6,71.8 248.3,67.8" fill="#24313B"></polygon><polygon points="241.6,63.9 248.3,67.8 241.6,71.8 234.8,67.8" fill="#56697A"></polygon><polygon points="239.6,179.3 268.7,196.1 268.7,158.0 239.6,141.2" fill="#D5E0E8"></polygon><polygon points="301.7,177.0 268.7,196.1 268.7,158.0 301.7,139.0" fill="#B4C6D3"></polygon><polygon points="272.6,122.2 301.7,139.0 268.7,158.0 239.6,141.2" fill="#FFFFFF"></polygon><polygon points="244.5,182.1 263.9,193.3 263.9,166.4 244.5,155.2" fill="#34444F"></polygon><polygon points="282.3,203.9 311.4,220.7 311.4,171.4 282.3,154.6" fill="#2B3135"></polygon><polygon points="344.4,201.7 311.4,220.7 311.4,171.4 344.4,152.4" fill="#15181A"></polygon><polygon points="315.3,135.6 344.4,152.4 311.4,171.4 282.3,154.6" fill="#4A5359"></polygon><polygon points="286.2,199.4 291.0,202.2 291.0,191.0 286.2,188.2" fill="#FFD95A"></polygon><polygon points="293.9,203.9 298.8,206.7 298.8,186.6 293.9,183.8" fill="#FFD95A"></polygon><polygon points="301.7,208.4 306.5,211.2 306.5,179.8 301.7,177.0" fill="#FFD95A"></polygon><polygon points="67.0,119.9 280.4,243.1 280.4,230.8 67.0,107.6" fill="#34444F"></polygon><polygon points="301.7,230.8 280.4,243.1 280.4,230.8 301.7,218.5" fill="#24313B"></polygon><polygon points="88.3,95.3 301.7,218.5 280.4,230.8 67.0,107.6" fill="#56697A"></polygon><line x1="91.2" y1="98.1" x2="71.8" y2="109.3" stroke="#34444F" stroke-width="2"></line><line x1="102.9" y1="104.8" x2="83.5" y2="116.0" stroke="#34444F" stroke-width="2"></line><line x1="114.5" y1="111.5" x2="95.1" y2="122.7" stroke="#34444F" stroke-width="2"></line><line x1="126.1" y1="118.2" x2="106.7" y2="129.4" stroke="#34444F" stroke-width="2"></line><line x1="137.8" y1="125.0" x2="118.4" y2="136.2" stroke="#34444F" stroke-width="2"></line><line x1="149.4" y1="131.7" x2="130.0" y2="142.9" stroke="#34444F" stroke-width="2"></line><line x1="161.1" y1="138.4" x2="141.7" y2="149.6" stroke="#34444F" stroke-width="2"></line><line x1="172.7" y1="145.1" x2="153.3" y2="156.3" stroke="#34444F" stroke-width="2"></line><line x1="184.3" y1="151.8" x2="164.9" y2="163.0" stroke="#34444F" stroke-width="2"></line><line x1="196.0" y1="158.6" x2="176.6" y2="169.8" stroke="#34444F" stroke-width="2"></line><line x1="207.6" y1="165.3" x2="188.2" y2="176.5" stroke="#34444F" stroke-width="2"></line><line x1="219.2" y1="172.0" x2="199.8" y2="183.2" stroke="#34444F" stroke-width="2"></line><line x1="230.9" y1="178.7" x2="211.5" y2="189.9" stroke="#34444F" stroke-width="2"></line><line x1="242.5" y1="185.4" x2="223.1" y2="196.6" stroke="#34444F" stroke-width="2"></line><line x1="254.2" y1="192.2" x2="234.8" y2="203.4" stroke="#34444F" stroke-width="2"></line><line x1="265.8" y1="198.9" x2="246.4" y2="210.1" stroke="#34444F" stroke-width="2"></line><line x1="277.4" y1="205.6" x2="258.0" y2="216.8" stroke="#34444F" stroke-width="2"></line><line x1="289.1" y1="212.3" x2="269.7" y2="223.5" stroke="#34444F" stroke-width="2"></line><g class="pak"><polygon points="71.8,104.8 85.4,112.6 85.4,100.3 71.8,92.5" fill="#F5C300"></polygon><polygon points="97.0,105.9 85.4,112.6 85.4,100.3 97.0,93.6" fill="#C99B00"></polygon><polygon points="83.5,85.8 97.0,93.6 85.4,100.3 71.8,92.5" fill="#FFE37A"></polygon></g><polygon points="55.3,149.0 78.6,162.5 78.6,159.8 55.3,146.4" fill="#A87439"></polygon><polygon points="96.1,152.4 78.6,162.5 78.6,159.8 96.1,149.7" fill="#8B5D2A"></polygon><polygon points="72.8,136.3 96.1,149.7 78.6,159.8 55.3,146.4" fill="#D8A56A"></polygon><polygon points="58.2,146.9 77.6,158.1 77.6,143.6 58.2,132.4" fill="#D5E0E8"></polygon><polygon points="93.2,149.2 77.6,158.1 77.6,143.6 93.2,134.6" fill="#B4C6D3"></polygon><polygon points="73.8,123.4 93.2,134.6 77.6,143.6 58.2,132.4" fill="#FFFFFF"></polygon><polygon points="125.2,189.4 148.4,202.8 148.4,200.1 125.2,186.7" fill="#A87439"></polygon><polygon points="165.9,192.7 148.4,202.8 148.4,200.1 165.9,190.0" fill="#8B5D2A"></polygon><polygon points="142.6,176.6 165.9,190.0 148.4,200.1 125.2,186.7" fill="#D8A56A"></polygon><polygon points="128.1,187.2 147.5,198.4 147.5,183.9 128.1,172.7" fill="#D5E0E8"></polygon><polygon points="163.0,189.5 147.5,198.4 147.5,183.9 163.0,174.9" fill="#B4C6D3"></polygon><polygon points="143.6,163.7 163.0,174.9 147.5,183.9 128.1,172.7" fill="#FFFFFF"></polygon><polygon points="195.0,229.7 218.3,243.1 218.3,240.4 195.0,227.0" fill="#A87439"></polygon><polygon points="235.7,233.0 218.3,243.1 218.3,240.4 235.7,230.4" fill="#8B5D2A"></polygon><polygon points="212.5,216.9 235.7,230.4 218.3,240.4 195.0,227.0" fill="#D8A56A"></polygon><polygon points="197.9,227.6 217.3,238.8 217.3,224.2 197.9,213.0" fill="#D5E0E8"></polygon><polygon points="232.8,229.8 217.3,238.8 217.3,224.2 232.8,215.2" fill="#B4C6D3"></polygon><polygon points="213.4,204.0 232.8,215.2 217.3,224.2 197.9,213.0" fill="#FFFFFF"></polygon><g class="nr"><circle cx="142.6" cy="38.2" r="11"></circle><text x="142.6" y="42.8" text-anchor="middle" font-size="13" font-weight="700">1</text></g><g class="nr"><circle cx="185.3" cy="78.5" r="11"></circle><text x="185.3" y="83.1" text-anchor="middle" font-size="13" font-weight="700">2</text></g><g class="nr"><circle cx="216.3" cy="74.0" r="11"></circle><text x="216.3" y="78.6" text-anchor="middle" font-size="13" font-weight="700">3</text></g><g class="nr"><circle cx="270.7" cy="127.8" r="11"></circle><text x="270.7" y="132.4" text-anchor="middle" font-size="13" font-weight="700">4</text></g><g class="nr"><circle cx="313.3" cy="141.2" r="11"></circle><text x="313.3" y="145.8" text-anchor="middle" font-size="13" font-weight="700">5</text></g></svg>
-<div class="stations" id="stations"></div>
+<div class="stations" id="stations" role="radiogroup" aria-label="Kies een stap"></div>
 <p class="uitleg" aria-live="polite"><b id="station"></b><span id="uitleg"></span></p>
 <div class="portfolio">
 <p class="benieuwd">Benieuwd wat ik hiermee heb gebouwd?</p>
@@ -315,11 +318,11 @@ a.vraagmail[hidden]{display:none}
     gekozen = i;
     $('vraagmail').hidden = !vragen[i].mail;
     reserveer();
-    [...$('vragen').children].forEach((k, n) => k.setAttribute('aria-pressed', n === i));
+    [...$('vragen').children].forEach((k, n) => k.setAttribute('aria-checked', n === i));
     $('sql').replaceChildren(...vragen[i].sql.flatMap(([k, t], n) => [n ? '\n' : '', el('b', k), ' ' + t]));
   };
   vragen.forEach((x, i) => {
-    const k = el('button', x.v); k.type = 'button';
+    const k = el('button', x.v); k.type = 'button'; k.setAttribute('role', 'radio');
     k.addEventListener('click', () => {
       if (i === gekozen) return;
       clearTimeout(klok); kies(i);
@@ -343,17 +346,27 @@ a.vraagmail[hidden]{display:none}
   const stations = [["Data","Ik vergelijk per productiestap hoe lang orders wachten voordat het werk verdergaat."],["Inzicht","Ik zie bij welke productiestap de wachttijd elke week oploopt."],["Oplossing","Ik maak een dashboard dat laat zien waar werk zich opstapelt."],["Invoering","Ik kijk met het team wanneer het signaal helpt om bij te sturen."],["Impact","Ik meet opnieuw of orders op die plek korter wachten."]];
   const plek = [[17.5,10.1],[60.1,34.7],[102.8,59.4],[145.5,84],[188.2,108.6]];
   const naar = (i) => {
-    [...$('stations').children].forEach((k, n) => k.setAttribute('aria-pressed', n === i));
+    [...$('stations').children].forEach((k, n) => k.setAttribute('aria-checked', n === i));
     document.querySelector('.pak').style.transform = 'translate(' + plek[i][0] + 'px,' + plek[i][1] + 'px)';
     document.querySelectorAll('.nr').forEach((g, n) => g.classList.toggle('actief', n === i));
-    $('station').textContent = 'Station ' + (i + 1) + ' · ' + stations[i][0];
+    $('station').textContent = 'Stap ' + (i + 1) + ' van ' + stations.length + ' · ' + stations[i][0];
     $('uitleg').textContent = stations[i][1];
   };
   stations.forEach((s, i) => {
-    const k = el('button', s[0]); k.type = 'button'; k.setAttribute('aria-label', 'Station ' + (i + 1) + ', ' + s[0]);
+    const k = el('button', ''); k.type = 'button'; k.setAttribute('role', 'radio'); k.append(el('i', i + 1), s[0]); k.setAttribute('aria-label', 'Stap ' + (i + 1) + ' van ' + stations.length + ', ' + s[0]);
     k.addEventListener('click', () => naar(i)); $('stations').append(k);
   });
   naar(0);
+
+  // Keuzegroepen: Tab gaat naar de gekozen optie, pijltjes lopen langs de andere, spatie of Enter kiest.
+  const groepen = () => document.querySelectorAll('[role=radiogroup]').forEach((g) => { const l = [...g.children], a = l.find((x) => x === document.activeElement) || l.find((x) => x.getAttribute('aria-checked') === 'true'); l.forEach((x) => { x.tabIndex = x === a ? 0 : -1; }); });
+  ['click', 'focusout'].forEach((e) => document.addEventListener(e, () => setTimeout(groepen)));
+  document.addEventListener('keydown', (e) => {
+    const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+    if (!d || e.target.getAttribute('role') !== 'radio') return;
+    const l = [...e.target.parentNode.children]; e.preventDefault(); l[(l.indexOf(e.target) + d + l.length) % l.length].focus(); groepen();
+  });
+  groepen();
 })();
 </script>
 </body>
