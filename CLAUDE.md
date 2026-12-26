@@ -1,11 +1,10 @@
 # Visitekaartje en portfolio
 
-Deze repository is openbaar. Zet er nooit een wachtwoord, sleutel of leesbare portfolio-inhoud in.
+Deze repository is openbaar. Zet er nooit een wachtwoord of sleutel in. De inhoud van het portfolio is sinds 27 december 2026 openbaar, op besluit van Stijn.
 
-## Portfolio achter een wachtwoord
+## Portfolio
 
-- `portfolio/index.html` bevat de wachtwoordpagina en de versleutelde inhoud (`const D = {iv, tekst}`).
-- `portfolio/sleutel.json` bevat de sleutel van die inhoud, zelf versleuteld met het wachtwoord van Stijn. **Pas dit bestand nooit aan.** Stijn wijzigt het zelf via `/portfolio/wachtwoord/`.
-- Versleutel de inhoud nooit rechtstreeks met een wachtwoord. Dan werkt het wachtwoord dat Stijn heeft ingesteld niet meer.
-- Inhoud bijwerken: `python3 portfolio/sluit.py pagina.html`. Stijn typt daarbij zelf zijn wachtwoord. Vraag er niet om in de chat.
+- `portfolio/index.html` is de leesbare pagina. Pas hem direct aan; versleutelen hoeft niet meer.
+- Zet er geen namen of gegevens van klanten of collega's in, en geen interne adressen.
+- `portfolio/sleutel.json`, `portfolio/sluit.py` en `portfolio/wachtwoord/` horen bij het oude slot en doen niets meer. **Pas `sleutel.json` nooit aan.**
 - Haal voor elke push eerst `origin/main` op. Er werken meerdere sessies aan deze pagina's.
