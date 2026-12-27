@@ -6,73 +6,62 @@ colors:
   inkt: "#15181A"
   papier: "#FFFFFF"
   akkoord-magenta: "#C4006F"
-  lood: "#4A5156"
-  invulgrijs: "#5D6468"
-  randgrijs: "#7B848B"
-  bonlijn: "#B9BEC2"
-  toetsgrijs: "#E9ECEE"
-  toetsgrijs-ingedrukt: "#D5DADD"
-  sleufgrijs: "#3A4046"
-  schermzwart: "#050607"
   proces-cyaan: "#00AEEF"
   proces-magenta: "#EC008C"
   proces-geel: "#FFF200"
+  gespreksblauw: "#D5E0E8"
+  wandgrijs: "#E4E9EC"
+  toetsgrijs: "#E9ECEE"
+  bonlijn: "#B9BEC2"
+  randgrijs: "#7B848B"
+  lood: "#4A5156"
+  demo-groen: "#113037"
+  schermzwart: "#050607"
 typography:
-  display:
+  titel:
     fontFamily: "Kop, Arial Narrow, Arial, sans-serif"
-    fontSize: "clamp(52px, min(21.4vw, 17svh - 41px), 84px)"
+    fontSize: "min(3.5rem, 14.2vw)"
     fontWeight: 800
-    lineHeight: 0.905
-    letterSpacing: "-0.032em"
-  display-besloten:
+    lineHeight: 0.94
+    letterSpacing: "-0.02em"
+  kop1:
     fontFamily: "Kop, Arial Narrow, Arial, sans-serif"
-    fontSize: "56px"
+    fontSize: "2.5rem"
     fontWeight: 800
-    lineHeight: 0.93
-    letterSpacing: "-0.03em"
-  headline:
+    lineHeight: 1
+  kop2:
     fontFamily: "Kop, Arial Narrow, Arial, sans-serif"
-    fontSize: "40px"
+    fontSize: "1.875rem"
     fontWeight: 800
     lineHeight: 1.05
-  title:
+  kop3:
     fontFamily: "Kop, Arial Narrow, Arial, sans-serif"
-    fontSize: "22px"
+    fontSize: "1.375rem"
     fontWeight: 800
     lineHeight: 1.12
-  belofte:
+  tekst:
     fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "20px"
-    fontWeight: 700
-    lineHeight: 1.15
-    letterSpacing: "-0.1px"
-  body:
-    fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "17px"
+    fontSize: "1.1875rem"
     fontWeight: 400
-    lineHeight: 1.412
-  bonregel:
-    fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "16px"
-    fontWeight: 600
-    lineHeight: 1.312
+    lineHeight: 1.4
   knop:
     fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "18px"
+    fontSize: "1.125rem"
     fontWeight: 600
-  bijschrift:
+    lineHeight: 1.2
+  klein:
     fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "15px"
+    fontSize: "1rem"
     fontWeight: 400
-    lineHeight: 1.267
+    lineHeight: 1.35
   stempel:
     fontFamily: "Tekst, Arial Narrow, Arial, sans-serif"
-    fontSize: "30px"
+    fontSize: "1.375rem"
     fontWeight: 700
-    lineHeight: 1.133
+    lineHeight: 1.4
   code:
-    fontFamily: "Mono, ui-monospace, Menlo, monospace"
-    fontSize: "13px"
+    fontFamily: "IBM Plex Mono, ui-monospace, Menlo, monospace"
+    fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
 rounded:
@@ -82,75 +71,59 @@ rounded:
 spacing:
   tussen: "8px"
   bon: "16px"
-  blok: "20px"
-  deel: "38px"
+  rand: "48px"
+  rand-laptop: "72px"
 components:
   knop-hoofd:
     backgroundColor: "{colors.inkt}"
     textColor: "{colors.papier}"
     typography: "{typography.knop}"
     rounded: "{rounded.knop}"
-    padding: "4px 8px"
+    padding: "8px 24px"
     height: "56px"
-  knop-papier:
+  knop-tweede:
     backgroundColor: "{colors.papier}"
     textColor: "{colors.inkt}"
     typography: "{typography.knop}"
     rounded: "{rounded.knop}"
-    padding: "4px 8px"
+    padding: "8px 24px"
     height: "56px"
-  knop-lijn:
-    textColor: "{colors.inkt}"
-    typography: "{typography.knop}"
-    rounded: "{rounded.knop}"
-    padding: "4px 48px"
-    height: "56px"
-  knop-lijn-hover:
-    backgroundColor: "{colors.inkt}"
-    textColor: "{colors.papier}"
   keuze:
-    textColor: "{colors.papier}"
+    textColor: "{colors.inkt}"
     rounded: "{rounded.knop}"
-    padding: "4px 8px"
-    height: "52px"
+    padding: "4px 12px"
+    height: "48px"
   keuze-gekozen:
-    backgroundColor: "{colors.drukkersgeel}"
-    textColor: "{colors.inkt}"
-  station:
-    backgroundColor: "{colors.papier}"
-    textColor: "{colors.inkt}"
-    rounded: "{rounded.knop}"
-    padding: "0 6px"
-    height: "56px"
-  station-gekozen:
     backgroundColor: "{colors.inkt}"
     textColor: "{colors.papier}"
-  invoerveld:
+  strook:
+    backgroundColor: "{colors.toetsgrijs}"
+    textColor: "{colors.inkt}"
+    rounded: "{rounded.bon}"
+    height: "52px"
+  strook-gekozen:
     backgroundColor: "{colors.papier}"
     textColor: "{colors.inkt}"
-    rounded: "{rounded.knop}"
-    padding: "0 14px"
-    height: "52px"
-  melding:
-    backgroundColor: "{colors.drukkersgeel}"
-    textColor: "{colors.inkt}"
-    padding: "8px 12px"
   bon:
     backgroundColor: "{colors.papier}"
     textColor: "{colors.inkt}"
     rounded: "{rounded.bon}"
-    padding: "14px 16px 16px"
+    padding: "12px 16px"
   stempel-akkoord:
+    backgroundColor: "{colors.papier}"
     textColor: "{colors.akkoord-magenta}"
     typography: "{typography.stempel}"
     rounded: "{rounded.knop}"
-    padding: "4px 12px"
-  codeblok:
-    backgroundColor: "{colors.schermzwart}"
-    textColor: "{colors.papier}"
-    typography: "{typography.code}"
-    rounded: "{rounded.knop}"
-    padding: "12px 14px"
+    padding: "0 10px"
+  projectregel:
+    backgroundColor: "{colors.papier}"
+    textColor: "{colors.inkt}"
+    rounded: "{rounded.bon}"
+  verdieping:
+    backgroundColor: "{colors.papier}"
+    textColor: "{colors.inkt}"
+    padding: "12px 16px"
+    height: "80px"
 ---
 
 # Design System: Stijn Groen
@@ -159,69 +132,70 @@ components:
 
 **Creative North Star: "De orderbon"**
 
-Elke pagina is een bon die net van de pers rolt. Wit papier ligt op een vol vlak drukkersgeel, de gegevens staan in vaste regels met een dunne lijn ertussen, en onderaan zitten de gaatjes van de afscheurrand. Een stempel zegt hoe het ervoor staat.
+Elke pagina is een bon die net van de pers rolt. Wit papier ligt op een vol vlak drukkersgeel, de gegevens staan in vaste regels met een dunne lijn ertussen, en een stempel zegt hoe het ervoor staat.
 
-De bon is een werkdocument en geen decor. Hij is fris gedrukt, plat en direct leesbaar: grote smalle letters, harde vlakken en geen nep-ouderdom. Wat uit de drukkerij komt, heeft een taak. Regels ordenen gegevens, het stempel meldt een status en de gleuf laat een antwoord naar buiten komen.
+De bon is een werkdocument en geen decor. Hij is fris gedrukt, plat en direct leesbaar: grote smalle letters, harde vlakken en geen nep-ouderdom. Wat uit de drukkerij komt, heeft een taak. Een perforatie laat zien dat je iets kunt losscheuren, een stempel meldt een status en een lege plek vraagt om een antwoord.
 
-De stijl wijst vier richtingen af: de standaard techsite met kleurverlopen en gloed, nostalgisch drukwerk met vergeeld papier en vlekken, het neutrale zakelijke cv, en grapjes die belangrijker worden dan de inhoud.
+Het kaartje past in één scherm. Het portfolio geeft elk project een eigen vorm die alleen bij die inhoud past. De stijl wijst vier richtingen af: de standaard techsite met kleurverlopen en gloed, nostalgisch drukwerk met vergeeld papier en vlekken, het neutrale zakelijke cv, en grapjes die belangrijker worden dan de inhoud.
 
 **Key Characteristics:**
-- Wit papier op volle vlakken geel of inkt
+- Wit papier op volle vlakken geel, inkt of lichtgrijs
 - Zeer vette, smalle koppen tegenover een smalle leesletter
 - Gegevens als bonregels: links het label, rechts het antwoord
 - Rechte bon, licht afgeronde knoppen
 - Plat, zonder schaduw
-- Eén korte beweging bij binnenkomst: de bon rolt uit, het stempel landt
+- Eén vorm per project, en die vorm kun je bedienen
 
 ## Colors
 
-Drie kleuren dragen alles: drukkersgeel, inkt en papier. Magenta is gereserveerd en grijs doet alleen dienst.
+Drukkersgeel, inkt en papier dragen alles. De proceskleuren uit de drukpers horen bij de projecten, en magenta op een stempel betekent akkoord.
 
 ### Primary
-- **Drukkersgeel** (#F0B400): de ondergrond van de pagina, de gekozen vraag, meldingen, SQL-sleutelwoorden en de browserbalk.
+- **Drukkersgeel** (#F0B400): de ondergrond van kaartje, orderboek en projectopening. In een vorm of demo betekent geel: let op, of hier wacht iets.
 
 ### Secondary
 - **Akkoord-magenta** (#C4006F): alleen het stempel Akkoord, zowel de rand als de letters.
 
 ### Tertiary
-- **Proceskleuren** (#00AEEF, #EC008C, #FFF200): samen met inkt de kleurbalk op de bon. De fabriekstekening gebruikt eigen tinten cyaan, magenta en geel voor haar vlakken.
+- **Proceskleuren** (#00AEEF, #EC008C, #FFF200): de vaste kleuren van project 1, 2 en 3. Project 4 is inkt.
+- **Gespreksblauw** (#D5E0E8): de kleur van project 5 en de ondergrond van het gesprek.
 
 ### Neutral
-- **Inkt** (#15181A): tekst, hoofdknoppen, randen, focusrand en de donkere sectie.
-- **Papier** (#FFFFFF): bonnen, gewone knoppen, invoervelden en tekst op inkt.
-- **Lood** (#4A5156): uitleg op papier en het stempel Besloten.
-- **Invulgrijs** (#5D6468): voorbeeldtekst in een leeg veld.
-- **Randgrijs** (#7B848B): de rand van niet-gekozen vragen op inkt.
-- **Bonlijn** (#B9BEC2): de lijnen tussen bonregels.
-- **Toetsgrijs** (#E9ECEE, ingedrukt #D5DADD): de kleine locatieknop op de bon.
-- **Sleufgrijs** (#3A4046): de gleuf waar het antwoord uit komt.
-- **Schermzwart** (#050607): de achtergrond van het SQL-blok.
+- **Inkt** (#15181A): tekst, hoofdknoppen, randen, focusrand en donkere secties.
+- **Papier** (#FFFFFF): bonnen, tweede knoppen, projectregels en de verdieping.
+- **Wandgrijs** (#E4E9EC): ondergrond van het wandbord en de sorteerbakken.
+- **Toetsgrijs** (#E9ECEE): stroken die niet gekozen zijn en de locatieknop.
+- **Bonlijn** (#B9BEC2): lijnen tussen bonregels.
+- **Randgrijs** (#7B848B): randen van keuzeknoppen, perforaties en het lege stempelvak.
+- **Lood** (#4A5156): uitleg op papier en tekst in een leeg vak.
+- **Demo-groen** (#113037): de kop en gekozen knoppen in de voorbeeldprogramma's.
+- **Schermzwart** (#050607): codeblokken.
 
 ### Named Rules
-**The Akkoord Rule.** Magenta betekent goedgekeurd en verder niets. De kleurbalk en tekeningen zijn de enige uitzondering; knoppen, links, cijfers, fouten en meldingen krijgen nooit magenta.
+**The Akkoord Rule.** Het stempel Akkoord is altijd en alleen akkoord-magenta (#C4006F). Knoppen, links, cijfers en meldingen krijgen die kleur nooit. Projectkleur 2 is het lichtere proces-magenta (#EC008C) met cijfers in inkt.
 
-**The Volle Vlakken Rule.** Een sectie is helemaal geel of helemaal inkt. Kleur loopt nooit over in een andere kleur.
+**The Volle Vlakken Rule.** Een sectie heeft één volle kleur. Kleur loopt nooit over in een andere kleur.
+
+**The Eén Zwarte Knop Rule.** Op een scherm is hooguit één hoofdactie zwart gevuld. Een gekozen strook hoort bij het papier en is dus wit met een streep van 5px inkt.
 
 ## Typography
 
 **Display Font:** Kop (Archivo, smal en extra vet), met Arial Narrow en Arial als reserve
 **Body Font:** Tekst (Archivo Narrow, 400 tot 700), met Arial Narrow en Arial als reserve
-**Label/Mono Font:** Mono (IBM Plex Mono, 400 en 600), met de monospace van het systeem als reserve
+**Label/Mono Font:** IBM Plex Mono (400 en 600), met de monospace van het systeem als reserve
 
-De koppen drukken zwaar en compact, de leesletter past veel op een smalle bon. Beide komen uit dezelfde familie, dus het verschil zit in gewicht en formaat. De lettertypen zijn als ingekorte woff2 in de pagina opgenomen; controleer bij nieuwe tekens of die erin zitten.
+De koppen drukken zwaar en compact, de leesletter past veel op een smalle bon. Alle maten staan in rem, zodat ze meegroeien met de letterinstelling van de bezoeker. De lettertypen zijn als ingekorte woff2 in de pagina opgenomen; controleer bij nieuwe tekens of die erin zitten.
 
 ### Hierarchy
-- **Display** (800, clamp(52px, min(21.4vw, 17svh - 41px), 84px), 0.905): de naam op het kaartje. Schaalt mee met breedte en zichtbare hoogte; op laptops tot 104px.
-- **Display besloten** (800, 56px, 0.93): de kop van de wachtwoordpagina; 48px op zeer smalle schermen.
-- **Headline** (800, 40px, 1.05): sectiekoppen; 36px onder 360px breed en 56px op laptops.
-- **Title** (800, 22px, 1.12): de kop op een antwoordbon; 26px op laptops.
-- **Belofte** (700, 20px, 1.15): de ene zin onder de naam; 18px tot 24px naar schermbreedte.
-- **Body** (400, 17px, 1.412): uitleg bij de stappen; 18px op de wachtwoordpagina en 19px op laptops.
-- **Bonregel** (label 400, antwoord 600, 16px, 1.312): alle gegevens op een bon; 18px op laptops.
-- **Knop** (600, 18px): knoppen. Vraagknoppen zijn 17px, stations 16px en vet.
-- **Bijschrift** (400, 15px, 1.267): uitleg bij een veld of knop. Kleinste maat voor leestekst; alleen de korte hulptekst in de knop zakt onder 360px naar 14px.
-- **Stempel** (700, 30px, 1.133): alleen stempels.
-- **Code** (400, 13px, 1.6): alleen het SQL-blok, met sleutelwoorden op 600; 16px op laptops.
+- **Titel** (800, min(3.5rem, 14.2vw), 0.94): de naam van een pagina; 6rem op laptops. De naam op het kaartje schaalt mee met de schermhoogte.
+- **Kop 1** (800, 2.5rem, 1): de kop van een vorm, demo of afsluiting; 3.5rem op laptops.
+- **Kop 2** (800, 1.875rem, 1.05): sectiekoppen; 2.5rem op laptops.
+- **Kop 3** (800, 1.375rem, 1.12): projectregels, antwoorden en verdieping.
+- **Tekst** (400, 1.1875rem, 1.4): lopende tekst, maximaal ongeveer 50 tekens breed. Op het kaartje 1.0625rem.
+- **Knop** (600, 1.125rem, 1.2): knoppen en tekstlinks.
+- **Klein** (400, 1rem, 1.35): bonregels en uitleg. Op het kaartje is 0.9375rem de ondergrens.
+- **Stempel** (700, 1.375rem, 1.4): grote stempels; kleine stempels zijn 1rem.
+- **Code** (400, 1rem, 1.6): alleen voor code.
 
 ### Named Rules
 **The Gewicht Rule.** Op een bonregel is het label gewoon en het antwoord halfvet. Zo vindt het oog het antwoord zonder extra kleur.
@@ -230,87 +204,76 @@ De koppen drukken zwaar en compact, de leesletter past veel op een smalle bon. B
 
 ## Layout
 
-Op telefoons staat alles in één gecentreerde kolom van maximaal 430px, met 16px ruimte links en rechts. Vanaf 600px breed wordt het kaartje maximaal 484px. De bon begint tegen de bovenrand, zodat hij uit het scherm lijkt te rollen.
+Het kaartje is één kolom van maximaal 462px. Vier panelen delen dezelfde plek, dus er verspringt niets als je van strook wisselt. De stroken en Contact opslaan blijven samen onder in beeld. Vanaf 900px staat links wie Stijn is en rechts het gekozen paneel.
 
-Vanaf 1000px staan de bon en de vragen naast elkaar in twee gelijke helften, geel en inkt. Daaronder loopt de fabriek over de volle breedte in 7 om 5 delen, met 72px ertussen en maximaal 1160px breed.
+Het portfolio is maximaal 1160px breed, met 16px ruimte links en rechts. Vanaf 900px wordt het tweekoloms. Elk project heeft dezelfde volgorde: vaste balk, opening in ongeveer één scherm, eigen vorm, demo, verdieping en contact. Een sectie heeft 48px ruimte boven en onder, op laptops 72px.
 
-Het ritme is krap binnen een groep en ruim tussen onderdelen: 8px tussen knoppen, 16px binnen de bon, 20px tussen blokken en 38px boven een nieuwe sectie (48px of 72px op laptops). Aanpassingen voor smalle telefoons zitten op 389px, 374px en 359px.
-
-Contact opslaan blijft onder in beeld plakken zolang de bon zichtbaar is. De maten rekenen met svh, zodat de browserbalk niets verbergt.
+Het ontwerp werkt vanaf 320px breed. Op lage schermen (tot 480px hoog) blijft er niets plakken.
 
 ### Named Rules
-**The Duim Rule.** Losse knoppen zijn minstens 52px hoog en hoofdacties 56px. Kleine bediening op de bon en tekstlinks houden een raakvlak van minstens 44px.
+**The Duim Rule.** Hoofdacties zijn minstens 56px hoog en keuzeknoppen 44 tot 52px. Tekstlinks houden een raakvlak van minstens 44px.
+
+**The Zelfde Plek Rule.** Terug, herladen en wisselen brengen je terug waar je was. Een wissel op hetzelfde scherm verschuift niets.
 
 ## Elevation & Depth
 
-Het systeem is plat: er zijn geen schaduwen. Diepte komt van papier op een vol kleurvlak, van de gaatjes die de ondergrond laten zien en van het antwoord dat onder de gleuf vandaan schuift.
-
-### Shadow Vocabulary
-- **Afdekrand** (`box-shadow: 0 0 0 8px #F0B400`): dekt de inhoud af achter de plakkende knoppen. Onzichtbaar op geel en dus geen hoogte-effect.
-- **Foutrand** (`box-shadow: 0 0 0 3px #F0B400`): gele rand om een ongeldig invoerveld.
+Het systeem is plat: er zijn geen schaduwen. Diepte komt van papier op een vol kleurvlak, van perforaties en van dingen die echt bewegen, zoals een briefje dat in een bak valt.
 
 ### Named Rules
 **The Plat Papier Rule.** Een bon ligt op de ondergrond en zweeft er niet boven. Een vage schaduw onder een bon of knop is fout.
 
 ## Shapes
 
-Papier is recht en bediening is licht afgerond. Bonnen hebben scherpe hoeken (0px), en knoppen, velden, stempels en het SQL-blok hebben 6px. Rond is er alleen voor de foto, de gaatjes en de stapnummers.
+Papier is recht en bediening is licht afgerond. Bonnen, stroken, bakken en projectregels hebben scherpe hoeken (0px). Knoppen en stempels hebben 6px. Rond is er alleen voor de foto, de gaatjes en de nummers in de fabriek.
 
-Onder aan een bon zitten dertien gaatjes van 12px in de kleur van de ondergrond. Lijnen hebben vaste diktes: 1px tussen bonregels, 1,5px om vraagknoppen en stapnummers, 2px om velden en lijnknoppen, 3px om stempels en als focusrand.
+Een stippellijn heeft altijd een betekenis: hier kun je scheuren, hier komt nog iets, of dit is nog niet bewezen. Lijnen hebben vaste diktes: 1px tussen bonregels, 1,5px om keuzeknoppen, 2px bij stippellijnen en kaders, 3px om grote stempels, bakken en als focusrand.
 
-Alleen stempels staan scheef: -9 graden op het kaartje en -7 graden op de wachtwoordpagina. Ze steken over de rechterrand van de bon.
-
-De fabriekstekening is isometrisch, met drie platte tinten per blok en zonder verloop.
+Alleen stempels staan scheef, altijd -7 graden.
 
 ## Components
 
 ### Buttons
 Stevige toetsen: vol, plat en groot genoeg voor een duim.
-- **Shape:** licht afgerond (6px), minstens 56px hoog, tekst gecentreerd.
-- **Hoofdknop:** wit op inkt. Contact opslaan loopt boven over twee kolommen, met een korte hulptekst eronder.
-- **Papierknop:** inkt op wit, voor gelijkwaardige acties zoals LinkedIn, Bellen en Mailen.
-- **Lijnknop:** doorzichtig met een rand van 2px inkt en een pijl rechts, voor Bekijk mijn projecten.
-- **Mailknop:** inkt op geel, 24px vet, alleen in de donkere sectie bij de hulpvraag.
-- **States:** ingedrukt zakt de dekking naar 75%. De lijnknop vult bij hover en indrukken met inkt; bij hover schuift de pijl 4px in 0,15 seconde. Focus is een rand van 3px in inkt, of wit op de donkere sectie. Uitgeschakeld is 60% dekking.
+- **Hoofdknop:** wit op inkt, minstens 56px hoog, 6px afgerond.
+- **Tweede knop:** inkt op wit met een rand van 1,5px inkt.
+- **Keuzeknop:** doorzichtig met een grijze of zwarte rand; gekozen wordt hij helemaal inkt. Een groep werkt als één geheel, ook met de pijltjestoetsen.
+- **Focus:** een rand van 3px in inkt, of wit op een donkere ondergrond.
 
-### Chips
-Keuzes werken als één groep, ook met de pijltjestoetsen.
-- **Vragen:** op inkt, doorzichtig met een grijze rand. De gekozen vraag wordt helemaal geel met inkt.
-- **Stations:** wit op geel, met een rond stapnummer boven de naam. Het gekozen station wordt helemaal inkt, en hetzelfde nummer licht op in de tekening.
-
-### Cards / Containers
-De bon is de enige kaart in het systeem.
-- **Corner Style:** scherp (0px), met gaatjes langs de onderkant.
-- **Background:** papier op geel of inkt.
-- **Shadow Strategy:** geen; zie Elevation & Depth.
-- **Border:** alleen 1px bonlijnen tussen de regels.
-- **Internal Padding:** 14px 16px 16px; op laptops 20px 32px 24px.
-- **Kopregel:** links het soort bon, rechts een nummer of aantal, 16px halfvet.
-
-### Inputs / Fields
-- **Op de bon:** het veld Waar is een gewone bonregel zonder rand, minstens 44px hoog, met de locatieknop rechts.
-- **Los veld:** wit met een rand van 2px inkt, 6px afgerond en 52px hoog. Wachtwoorden staan in monospace.
-- **Focus:** de algemene focusrand van 3px inkt.
-- **Error:** gele rand van 3px om het veld en een geel vlak met een vette melding eronder.
+### Stroken
+Vier scheurstroken onder aan het kaartje: Gegevens, Vragen, Werkwijze en Projecten. Niet gekozen is toetsgrijs met een perforatie erboven. Gekozen is wit, zit vast aan het papier, zakt 4px en krijgt een streep van 5px inkt.
 
 ### Stempel
-Het stempel meldt een status in één woord. Akkoord is magenta; Besloten is lood. Het landt één keer, van groot naar normaal, in 0,3 tot 0,35 seconde.
+Meldt een status in één of twee woorden. Akkoord is magenta; alle andere woorden zijn grijs. Op het kaartje staat eerst een leeg, gestippeld vak met "Stempel volgt". Na Contact opslaan landt Akkoord in 0,35 seconde. Akkoord staat alleen op iets wat af is; anders staat er Loopt, Te weinig of Nog open.
 
-### Antwoordbon
-Een antwoord schuift uit een grijze gleuf van 10px hoog, in 0,45 seconde. Het gewone antwoord staat eerst; de databasecode volgt eronder als bijvangst.
+### Projectregel
+Een nummer in de projectkleur, de titel, wat het opleverde, de stand en een kleine tekening van de vorm.
 
-### Fabriek
-Een isometrische hal met vijf genummerde stations langs een lopende band. Het pak op de band beweegt mee met het gekozen station.
+### Vaste balk
+Drukkersgeel, 54px hoog, met een lijn van 2px inkt eronder: terug naar de projecten, het nummer en links naar demo, uitleg en contact. Hij past op één regel vanaf 320px.
+
+### Vormen
+Elk project heeft er één, en geen twee werken hetzelfde.
+- **Weekstrook:** tien weken in staven; je loopt van proef 1 naar straks.
+- **Spoor:** elk uur is even lang (2.25rem). Kiezen vouwt de wachttijd open.
+- **Wandbord:** schermen aan een wand; wat niemand opent, valt eraf.
+- **Sorteerbakken:** een briefje valt in een bak en springt over als er meer bekend is.
+- **Gesprek:** je vraag is een zwarte regel, het antwoord een geperforeerd bonnetje.
+
+### Verdieping
+Een witte regel van minstens 80px met een titel, een korte uitleg en een plus. Klapt ter plekke open.
+
+### Voorbeeldprogramma
+De demo's hebben een eigen, rustige vormgeving met demo-groen, 8px afgeronde kaders en het label "Verzonnen data".
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** begin een nieuwe pagina met een bon: kopregel, grote kop, bonregels en gaatjes onderaan.
-- **Do** bewaar magenta (#C4006F) voor het stempel Akkoord.
-- **Do** toon fouten en meldingen in drukkersgeel (#F0B400) met inkt (#15181A) en een duidelijke zin.
-- **Do** maak een gekozen knop helemaal gevuld, zodat de keuze ook zonder kleur te zien is.
-- **Do** laat tekst en knoppen meegroeien met grotere letters: gebruik minimale hoogtes en regelhoogtes zonder eenheid.
-- **Do** zet animaties uit bij prefers-reduced-motion.
+- **Do** geef een nieuw project een eigen vorm die iets laat ervaren wat tekst niet kan.
+- **Do** begin elk project met Gebouwd, Resultaat, Nog open, Mijn rol en Gemaakt met.
+- **Do** bewaar akkoord-magenta (#C4006F) voor het stempel Akkoord.
+- **Do** zet bij verzonnen cijfers dat ze verzonnen zijn.
+- **Do** gebruik rem voor letters en voor vakken waar tekst in moet passen.
+- **Do** zet animaties uit bij prefers-reduced-motion en laat ze stoppen zodra de bezoeker zelf scrolt.
 
 ### Don't:
 - **Don't** gebruik kleurverlopen, gloed, zwevende kaarten of paarse AI-stijl.
@@ -318,5 +281,5 @@ Een isometrische hal met vijf genummerde stations langs een lopende band. Het pa
 - **Don't** val terug op een neutraal, grijsblauw cv.
 - **Don't** voeg cartooneske effecten of grapjes toe die de inhoud in de weg zitten.
 - **Don't** zet iets anders dan een stempel scheef.
-- **Don't** rond de hoeken van een bon af.
-- **Don't** gebruik monospace als decoratie; het is voor code en wachtwoorden.
+- **Don't** geef twee projecten dezelfde vorm of hetzelfde rijtje onderdelen om het rijtje.
+- **Don't** gebruik een stippellijn als versiering.

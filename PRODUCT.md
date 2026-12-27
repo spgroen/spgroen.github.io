@@ -37,9 +37,10 @@ Het kaartje legt de ontmoeting zelf vast. Datum en tijd van de scan staan op de 
 - Contact opslaan werkt met een vCard. Voor elke dag van 26 december 2026 tot en met 31 december 2029 staat er een bestand in `contact/`; daarbuiten geldt het algemene bestand. Is er een plek ingevuld, dan maakt de browser de vCard.
 - Wijzigen de contactgegevens, dan moeten zowel de bestanden in `contact/` als de code in `index.html` mee.
 - Locatie is optioneel. De bezoeker krijgt eerst uitleg. PDOK zoekt de plaatsnaam op bij afgeronde coördinaten en werkt alleen voor Nederland; zelf typen kan altijd.
-- De portfolioknop kent drie standen: besloten, open en uit.
+- Het stempel Akkoord op het kaartje landt na Contact opslaan. Het blijft staan zolang het tabblad open is.
 - De pagina's staan op `noindex, nofollow`.
-- Vaste termen: orderbon, orderboek, order, oplage, akkoord.
+- Vaste termen: orderbon, orderboek, project, strook, akkoord. "Order" is alleen een order uit de drukkerij, nooit een project.
+- Stijn spreekt voor zichzelf, werkt bij Simian en neemt geen eigen opdrachten aan.
 
 ## Brand Commitments
 
@@ -49,9 +50,10 @@ Het kaartje legt de ontmoeting zelf vast. Datum en tijd van de scan staan op de 
 
 ## Evidence on Hand
 
-- Openbare teksten over werkwijze, werk en loopbaan in `index.html`.
+- Openbare teksten over werkwijze, werk en loopbaan in `index.html` en `portfolio/index.html`.
 - Foto van Stijn in de pagina's en in de vCards.
 - Vijf projecten in het portfolio.
+- De aantallen 10, 22 en 30 bij project 3 zijn echt. Alle cijfers in de demo's zijn verzonnen en dat staat erbij.
 - Er zijn geen aanbevelingen, klantcitaten of resultaatcijfers vastgelegd. Verzin die niet.
 
 ## Product Principles
@@ -63,4 +65,4 @@ Het kaartje legt de ontmoeting zelf vast. Datum en tijd van de scan staan op de 
 
 ## Accessibility & Inclusion
 
-Er is geen formele norm gekozen. Deze bestaande voorzieningen moeten behouden blijven: minder beweging als de bezoeker dat instelt, tekst en knoppen die meegroeien met grotere letters, bediening van de keuzeknoppen met pijltjestoetsen, een zichtbare focusrand en meldingen voor schermlezers.
+Er is geen formele norm gekozen. Deze bestaande voorzieningen moeten behouden blijven: minder beweging als de bezoeker dat instelt, tekst en knoppen die meegroeien met grotere letters, bediening van de keuzeknoppen met pijltjestoetsen, een zichtbare focusrand, letters van 200% zonder afgekapte tekst en meldingen voor schermlezers.

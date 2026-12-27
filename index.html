@@ -29,7 +29,7 @@ button,.knop{font:600 var(--knop)/1.2 var(--tekstf);color:var(--inkt);border:0;b
 .heel{display:inline-block}
 
 /* ===== De bon ===== */
-main{max-width:462px;margin:0 auto;padding:0 16px 16px}
+main{max-width:462px;margin:0 auto;padding:0 16px 8px;overflow-x:clip}
 .bon{position:relative;background:#fff;padding:12px 16px 4px;animation:rol .6s cubic-bezier(.3,.7,.3,1)}
 .boven{display:flex;justify-content:space-between;gap:12px;font-size:var(--klein);line-height:1.3;font-weight:600}
 .naam{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-top:8px}
@@ -81,19 +81,21 @@ h1{font:800 var(--titel)/.905 var(--kopf);letter-spacing:-.032em}
 .uitleg{margin-top:8px;font-size:var(--tekst);line-height:1.412;text-wrap:pretty}
 #projecten{list-style:none}
 #projecten li{border-top:1px solid var(--lijn)}
-#projecten a{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:50px;padding:4px 0;color:inherit;font-size:var(--tekst);line-height:1.2;text-decoration:none}
-#projecten i{display:grid;place-items:center;width:32px;height:32px;background:var(--k);color:var(--t);font:800 var(--tekst) var(--kopf)}
+.alles{display:flex;align-items:center;min-height:44px;border-top:1px solid var(--lijn);color:inherit;font-size:var(--tekst);font-weight:600;text-underline-offset:4px;text-decoration-thickness:1.5px}
+#projecten a{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:48px;padding:4px 0;color:inherit;font-size:var(--tekst);line-height:1.2;text-decoration:none}
+#projecten i{display:grid;place-items:center;width:32px;height:32px;background:var(--k);color:var(--t);font:800 1.25rem var(--kopf)}
 #projecten b{font-weight:700}#projecten small{font-size:var(--bij)}
 
 /* ===== Scheurstroken: los geknipt, bovenaan nog vast met een perforatie ===== */
 .stroken{display:grid;grid-template-columns:repeat(auto-fit,minmax(4.6em,1fr));gap:3px;padding-bottom:8px;font-size:var(--tekst)}
-.stroken button{min-height:52px;padding:4px 2px;border-top:2px dashed var(--rand);border-radius:0;background:#fff;font-size:1em;font-weight:700;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
-.stroken button[aria-selected=true]{transform:translateY(6px);border-top-color:transparent;background:var(--inkt);color:#fff}
-.stroken button:focus-visible{outline-offset:-6px}.stroken button[aria-selected=true]:focus-visible{outline-color:#fff}
-.opslaan{position:sticky;bottom:8px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;margin-top:8px;padding:4px 8px;background:var(--inkt);color:#fff;box-shadow:0 0 0 8px var(--geel);text-align:center;text-decoration:none}
+.stroken button{min-height:52px;padding:4px 2px;border-top:2px dashed var(--rand);border-radius:0;background:#E9ECEE;font-size:1em;font-weight:700;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.stroken button[aria-selected=true]{margin-top:-2px;transform:translateY(4px);border-top-color:#fff;background:#fff;box-shadow:0 -4px #fff,inset 0 -5px var(--inkt)}
+.stroken button:focus-visible{outline-offset:-9px}
+.voet{position:sticky;bottom:0;z-index:2;padding-bottom:8px;background:var(--geel)}
+.opslaan{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;margin-top:8px;padding:4px 8px;background:var(--inkt);color:#fff;text-align:center;text-decoration:none}
 .opslaan small{font-size:var(--bij);font-weight:500}
 .opslaan:active{background:#2B3135}
-noscript p{padding:18px 0;font-size:var(--tekst)}
+noscript p{max-width:462px;margin:0 auto;padding:16px;font-size:var(--tekst)}
 @media (hover:hover){.stroken button:not([aria-selected=true]):hover{transform:translateY(4px)}#projecten a:hover b{text-decoration:underline;text-underline-offset:4px}}
 
 @keyframes rol{from{clip-path:inset(0 -40px 58% -40px)}to{clip-path:inset(0 -40px -12px -40px)}}
@@ -105,12 +107,12 @@ noscript p{padding:18px 0;font-size:var(--tekst)}
 @media (max-width:359px){:root{--titel:52px;--tekst:1rem}.pas img{width:72px}.stempelvak{min-width:100px}.rij{column-gap:8px}.rij>:first-child{flex-basis:5.4em}.stroken{font-size:.9375rem}.opslaan small{font-size:.875rem}}
 /* Hogere telefoons: dezelfde opbouw, ruimer gezet */
 @media (min-height:760px) and (max-width:899px){.bon{padding:16px 16px 14px}.rij:not(.waar,.contactrij){padding:8px 0}#p-1 .rij{padding:7px 0}.panelen{margin-top:14px}.pas img{width:112px}.stempelvak{min-width:124px;min-height:42px}.smal-alleen{margin-bottom:14px}.fabriek{height:228px}#projecten a{min-height:62px}.stroken button{min-height:62px}.keuzes button{min-height:50px}.opslaan{min-height:62px;margin-top:14px}}
-/* Liggende telefoon: de knop staat gewoon onder de bon, anders bedekt hij hem */
-@media (max-height:480px){.opslaan{position:static}}
+/* Liggende telefoon: stroken en knop staan gewoon onder de bon, anders bedekken ze hem */
+@media (max-height:480px){.voet{position:static}}
 /* Laptop: links wie, rechts het gekozen paneel, stroken over de volle breedte */
 @media (min-width:900px){
 :root{--titel:clamp(72px,min(10vw,15svh),150px);--inleiding:clamp(1.375rem,3.5svh,2rem);--klein:1.25rem;--tekst:1.25rem;--bij:1.0625rem}
-main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;padding:0 48px clamp(16px,4.4svh,40px)}
+main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;padding:0 48px clamp(0px,2.6svh,24px)}
 .bon{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 72px;align-items:start;padding:clamp(16px,3.5svh,32px) 48px clamp(12px,4svh,40px)}
 .boven{font-size:1rem}.naam{margin-top:20px}.pas img{width:clamp(104px,11vw,148px)}
 .stempelvak{min-width:156px;min-height:54px;margin-top:10px;font-size:1rem}.stempel{font-size:2.125rem}
@@ -118,7 +120,7 @@ main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;paddi
 .panelen{margin-top:0;padding-top:clamp(16px,4.8svh,44px)}.rij:not(.waar,.contactrij),#p-1 .rij{padding:clamp(5px,1.45svh,13px) 0}.waar,.contactrij{padding:6px 0}
 .keuzes{gap:8px;margin-bottom:16px}.keuzes button{min-height:52px;font-size:1.125rem}.fabriek{height:clamp(150px,31svh,280px)}#projecten a{min-height:64px}
 .stroken{gap:4px;font-size:1.375rem}.stroken button{min-height:clamp(56px,8.4svh,76px)}
-.opslaan{bottom:16px;align-self:flex-start;width:50%;min-height:64px;margin-top:clamp(10px,2.2svh,20px);box-shadow:none}
+.voet{padding-bottom:16px}.opslaan{width:calc(50% - 2px);min-height:64px;margin:clamp(10px,2.2svh,20px) 0 0 auto}
 }
 @media (prefers-reduced-motion:reduce){.bon,.net .bon,.net .stempel,.paneel:not([hidden]){animation:none}.pak,.stroken button{transition:none}}
 </style>
@@ -137,27 +139,29 @@ main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;paddi
 <div class="rij"><span>Functie</span><b>Operational Data &amp; AI Solutions Analyst</b></div>
 <div class="rij"><span>Werkgever</span><b>Drukkerij Simian, Westerbroek</b></div>
 <div class="rij"><span>Gesproken op</span><b id="wanneer">vandaag</b></div>
-<div class="rij waar"><label for="waar">Waar</label><span class="plek"><input id="waar" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="Vul zelf in" aria-describedby="waaruitleg"><button type="button" id="locatie" aria-label="Gebruik mijn locatie"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 15C7 15 13 10.2 13 6.5A6 6 0 0 0 1 6.5C1 10.2 7 15 7 15Z"></path><circle cx="7" cy="6.5" r="1.9"></circle></svg><span>Locatie</span></button></span></div>
+<div class="rij waar"><label for="waar">Waar</label><span class="plek"><input id="waar" type="text" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="Vul zelf in" aria-describedby="waaruitleg"><button type="button" id="locatie"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 15C7 15 13 10.2 13 6.5A6 6 0 0 0 1 6.5C1 10.2 7 15 7 15Z"></path><circle cx="7" cy="6.5" r="1.9"></circle></svg><span>Locatie</span></button></span></div>
 <p class="waaruitleg" id="waaruitleg" role="status">Optioneel. Komt in de notitie bij mijn contact.</p>
 <div class="rij contactrij"><span>Contact</span><span class="links"><a id="bel">Bellen</a><a id="mail">Mailen</a><a href="https://www.linkedin.com/in/-stijn-groen-" rel="noopener">LinkedIn</a></span></div>
 </div>
-<div class="paneel" role="tabpanel" id="p-1" aria-labelledby="t-1">
+<div class="paneel" role="tabpanel" id="p-1" aria-labelledby="t-1" hidden>
 <div class="keuzes" id="vragen" role="radiogroup" aria-label="Kies een vraag"></div>
 <div id="rijen" aria-live="polite"></div>
 </div>
-<div class="paneel" role="tabpanel" id="p-2" aria-labelledby="t-2">
+<div class="paneel" role="tabpanel" id="p-2" aria-labelledby="t-2" hidden>
 <svg class="fabriek" role="img" aria-label="Kleine fabriekshal met machines langs een lopende band, drie ervan genummerd" viewBox="14 0 362 280"><polygon points="18.5,149.0 243.5,279.0 243.5,271.1 18.5,141.2" fill="#A9BDCB"></polygon><polygon points="371.5,205.0 243.5,279.0 243.5,271.1 371.5,197.2" fill="#8FA7B7"></polygon><polygon points="146.5,67.3 371.5,197.2 243.5,271.1 18.5,141.2" fill="#F4F8FA"></polygon><line x1="165.9" y1="85.2" x2="49.5" y2="152.4" stroke="#DCE6EC" stroke-width="1"></line><line x1="185.3" y1="96.4" x2="68.9" y2="163.6" stroke="#DCE6EC" stroke-width="1"></line><line x1="204.7" y1="107.6" x2="88.3" y2="174.8" stroke="#DCE6EC" stroke-width="1"></line><line x1="224.1" y1="118.8" x2="107.7" y2="186.0" stroke="#DCE6EC" stroke-width="1"></line><line x1="243.5" y1="130.0" x2="127.1" y2="197.2" stroke="#DCE6EC" stroke-width="1"></line><line x1="262.9" y1="141.2" x2="146.5" y2="208.4" stroke="#DCE6EC" stroke-width="1"></line><line x1="282.3" y1="152.4" x2="165.9" y2="219.6" stroke="#DCE6EC" stroke-width="1"></line><line x1="301.7" y1="163.6" x2="185.3" y2="230.8" stroke="#DCE6EC" stroke-width="1"></line><line x1="321.1" y1="174.8" x2="204.7" y2="242.0" stroke="#DCE6EC" stroke-width="1"></line><line x1="340.5" y1="186.0" x2="224.1" y2="253.2" stroke="#DCE6EC" stroke-width="1"></line><polygon points="111.6,105.4 140.7,122.2 140.7,68.4 111.6,51.6" fill="#0093C9"></polygon><polygon points="173.7,103.1 140.7,122.2 140.7,68.4 173.7,49.4" fill="#00678F"></polygon><polygon points="144.6,32.6 173.7,49.4 140.7,68.4 111.6,51.6" fill="#4CC8F2"></polygon><polygon points="115.5,98.6 136.8,111.0 136.8,103.8 115.5,91.5" fill="#D6F2FC"></polygon><polygon points="115.5,86.3 136.8,98.6 136.8,91.5 115.5,79.2" fill="#D6F2FC"></polygon><polygon points="115.5,74.0 136.8,86.3 136.8,79.2 115.5,66.8" fill="#D6F2FC"></polygon><polygon points="154.3,130.0 183.4,146.8 183.4,108.7 154.3,91.9" fill="#D5E0E8"></polygon><polygon points="216.3,127.8 183.4,146.8 183.4,108.7 216.3,89.7" fill="#B4C6D3"></polygon><polygon points="187.2,72.9 216.3,89.7 183.4,108.7 154.3,91.9" fill="#FFFFFF"></polygon><polygon points="158.1,126.6 163.0,129.4 163.0,120.5 158.1,117.7" fill="#D1007C"></polygon><polygon points="165.9,131.1 170.8,133.9 170.8,118.2 165.9,115.4" fill="#D1007C"></polygon><polygon points="173.7,135.6 178.5,138.4 178.5,114.9 173.7,112.1" fill="#D1007C"></polygon><polygon points="196.9,154.6 226.0,171.4 226.0,106.5 196.9,89.7" fill="#D1007C"></polygon><polygon points="259.0,152.4 226.0,171.4 226.0,106.5 259.0,87.4" fill="#98005A"></polygon><polygon points="229.9,70.6 259.0,87.4 226.0,106.5 196.9,89.7" fill="#F25BAF"></polygon><polygon points="200.8,136.7 222.2,149.0 222.2,117.7 200.8,105.4" fill="#FFFFFF"></polygon><polygon points="203.7,117.1 219.2,126.1 219.2,121.6 203.7,112.6" fill="#24313B"></polygon><polygon points="203.7,127.2 213.4,132.8 213.4,128.3 203.7,122.7" fill="#24313B"></polygon><polygon points="234.8,88.0 241.6,91.9 241.6,71.8 234.8,67.8" fill="#34444F"></polygon><polygon points="248.3,88.0 241.6,91.9 241.6,71.8 248.3,67.8" fill="#24313B"></polygon><polygon points="241.6,63.9 248.3,67.8 241.6,71.8 234.8,67.8" fill="#56697A"></polygon><polygon points="239.6,179.3 268.7,196.1 268.7,158.0 239.6,141.2" fill="#D5E0E8"></polygon><polygon points="301.7,177.0 268.7,196.1 268.7,158.0 301.7,139.0" fill="#B4C6D3"></polygon><polygon points="272.6,122.2 301.7,139.0 268.7,158.0 239.6,141.2" fill="#FFFFFF"></polygon><polygon points="244.5,182.1 263.9,193.3 263.9,166.4 244.5,155.2" fill="#34444F"></polygon><polygon points="282.3,203.9 311.4,220.7 311.4,171.4 282.3,154.6" fill="#2B3135"></polygon><polygon points="344.4,201.7 311.4,220.7 311.4,171.4 344.4,152.4" fill="#15181A"></polygon><polygon points="315.3,135.6 344.4,152.4 311.4,171.4 282.3,154.6" fill="#4A5359"></polygon><polygon points="286.2,199.4 291.0,202.2 291.0,191.0 286.2,188.2" fill="#FFD95A"></polygon><polygon points="293.9,203.9 298.8,206.7 298.8,186.6 293.9,183.8" fill="#FFD95A"></polygon><polygon points="301.7,208.4 306.5,211.2 306.5,179.8 301.7,177.0" fill="#FFD95A"></polygon><polygon points="67.0,119.9 280.4,243.1 280.4,230.8 67.0,107.6" fill="#34444F"></polygon><polygon points="301.7,230.8 280.4,243.1 280.4,230.8 301.7,218.5" fill="#24313B"></polygon><polygon points="88.3,95.3 301.7,218.5 280.4,230.8 67.0,107.6" fill="#56697A"></polygon><line x1="91.2" y1="98.1" x2="71.8" y2="109.3" stroke="#34444F" stroke-width="2"></line><line x1="102.9" y1="104.8" x2="83.5" y2="116.0" stroke="#34444F" stroke-width="2"></line><line x1="114.5" y1="111.5" x2="95.1" y2="122.7" stroke="#34444F" stroke-width="2"></line><line x1="126.1" y1="118.2" x2="106.7" y2="129.4" stroke="#34444F" stroke-width="2"></line><line x1="137.8" y1="125.0" x2="118.4" y2="136.2" stroke="#34444F" stroke-width="2"></line><line x1="149.4" y1="131.7" x2="130.0" y2="142.9" stroke="#34444F" stroke-width="2"></line><line x1="161.1" y1="138.4" x2="141.7" y2="149.6" stroke="#34444F" stroke-width="2"></line><line x1="172.7" y1="145.1" x2="153.3" y2="156.3" stroke="#34444F" stroke-width="2"></line><line x1="184.3" y1="151.8" x2="164.9" y2="163.0" stroke="#34444F" stroke-width="2"></line><line x1="196.0" y1="158.6" x2="176.6" y2="169.8" stroke="#34444F" stroke-width="2"></line><line x1="207.6" y1="165.3" x2="188.2" y2="176.5" stroke="#34444F" stroke-width="2"></line><line x1="219.2" y1="172.0" x2="199.8" y2="183.2" stroke="#34444F" stroke-width="2"></line><line x1="230.9" y1="178.7" x2="211.5" y2="189.9" stroke="#34444F" stroke-width="2"></line><line x1="242.5" y1="185.4" x2="223.1" y2="196.6" stroke="#34444F" stroke-width="2"></line><line x1="254.2" y1="192.2" x2="234.8" y2="203.4" stroke="#34444F" stroke-width="2"></line><line x1="265.8" y1="198.9" x2="246.4" y2="210.1" stroke="#34444F" stroke-width="2"></line><line x1="277.4" y1="205.6" x2="258.0" y2="216.8" stroke="#34444F" stroke-width="2"></line><line x1="289.1" y1="212.3" x2="269.7" y2="223.5" stroke="#34444F" stroke-width="2"></line><g class="pak"><polygon points="71.8,104.8 85.4,112.6 85.4,100.3 71.8,92.5" fill="#F5C300"></polygon><polygon points="97.0,105.9 85.4,112.6 85.4,100.3 97.0,93.6" fill="#C99B00"></polygon><polygon points="83.5,85.8 97.0,93.6 85.4,100.3 71.8,92.5" fill="#FFE37A"></polygon></g><polygon points="55.3,149.0 78.6,162.5 78.6,159.8 55.3,146.4" fill="#A87439"></polygon><polygon points="96.1,152.4 78.6,162.5 78.6,159.8 96.1,149.7" fill="#8B5D2A"></polygon><polygon points="72.8,136.3 96.1,149.7 78.6,159.8 55.3,146.4" fill="#D8A56A"></polygon><polygon points="58.2,146.9 77.6,158.1 77.6,143.6 58.2,132.4" fill="#D5E0E8"></polygon><polygon points="93.2,149.2 77.6,158.1 77.6,143.6 93.2,134.6" fill="#B4C6D3"></polygon><polygon points="73.8,123.4 93.2,134.6 77.6,143.6 58.2,132.4" fill="#FFFFFF"></polygon><polygon points="125.2,189.4 148.4,202.8 148.4,200.1 125.2,186.7" fill="#A87439"></polygon><polygon points="165.9,192.7 148.4,202.8 148.4,200.1 165.9,190.0" fill="#8B5D2A"></polygon><polygon points="142.6,176.6 165.9,190.0 148.4,200.1 125.2,186.7" fill="#D8A56A"></polygon><polygon points="128.1,187.2 147.5,198.4 147.5,183.9 128.1,172.7" fill="#D5E0E8"></polygon><polygon points="163.0,189.5 147.5,198.4 147.5,183.9 163.0,174.9" fill="#B4C6D3"></polygon><polygon points="143.6,163.7 163.0,174.9 147.5,183.9 128.1,172.7" fill="#FFFFFF"></polygon><polygon points="195.0,229.7 218.3,243.1 218.3,240.4 195.0,227.0" fill="#A87439"></polygon><polygon points="235.7,233.0 218.3,243.1 218.3,240.4 235.7,230.4" fill="#8B5D2A"></polygon><polygon points="212.5,216.9 235.7,230.4 218.3,240.4 195.0,227.0" fill="#D8A56A"></polygon><polygon points="197.9,227.6 217.3,238.8 217.3,224.2 197.9,213.0" fill="#D5E0E8"></polygon><polygon points="232.8,229.8 217.3,238.8 217.3,224.2 232.8,215.2" fill="#B4C6D3"></polygon><polygon points="213.4,204.0 232.8,215.2 217.3,224.2 197.9,213.0" fill="#FFFFFF"></polygon><g class="nr"><circle cx="142.6" cy="38.2" r="11"></circle><text x="142.6" y="42.8" text-anchor="middle" font-size="13" font-weight="700">1</text></g><g class="nr"><circle cx="185.3" cy="78.5" r="11"></circle><text x="185.3" y="83.1" text-anchor="middle" font-size="13" font-weight="700">2</text></g><g class="nr"><circle cx="216.3" cy="74.0" r="11"></circle><text x="216.3" y="78.6" text-anchor="middle" font-size="13" font-weight="700">3</text></g><g class="nr"><circle cx="270.7" cy="127.8" r="11"></circle><text x="270.7" y="132.4" text-anchor="middle" font-size="13" font-weight="700">4</text></g><g class="nr"><circle cx="313.3" cy="141.2" r="11"></circle><text x="313.3" y="145.8" text-anchor="middle" font-size="13" font-weight="700">5</text></g></svg>
 <div class="keuzes drie" id="stappen" role="radiogroup" aria-label="Kies een stap"></div>
 <p class="uitleg" id="uitleg" aria-live="polite"></p>
 </div>
-<div class="paneel" role="tabpanel" id="p-3" aria-labelledby="t-3"><ol id="projecten"></ol></div>
+<div class="paneel" role="tabpanel" id="p-3" aria-labelledby="t-3" hidden><ol id="projecten"></ol><a class="alles" href="/portfolio/" data-portfolio>Bekijk het hele portfolio</a></div>
 </div>
 </div>
+<div class="voet">
 <div class="stroken" role="tablist" aria-label="Kies wat er op de bon staat"><button type="button" role="tab" id="t-0" aria-controls="p-0" aria-selected="true">Gegevens</button><button type="button" role="tab" id="t-1" aria-controls="p-1">Vragen</button><button type="button" role="tab" id="t-2" aria-controls="p-2">Werkwijze</button><button type="button" role="tab" id="t-3" aria-controls="p-3">Projecten</button></div>
 <a class="knop opslaan" href="contact/Stijn-Groen.vcf" id="opslaan">Contact opslaan<small id="hulp"></small></a>
+</div>
 <p class="alleen-lezer" id="opgeslagen" role="status"></p>
 </main>
-<noscript><p>Zet JavaScript aan om mijn contactgegevens op te slaan.</p></noscript>
+<noscript><p>Contact opslaan werkt gewoon. Zet JavaScript aan voor de vragen, mijn werkwijze en de projecten.</p></noscript>
 
 <script>
 (() => {
@@ -287,7 +291,7 @@ main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;paddi
   /* Vragen */
   const vragen = [
     ['Wat los je op?', [['Stilstand', 'Ik vind in de data waar het werk blijft liggen'], ['Verschil', 'Ik zoek uit waarom dezelfde klus steeds anders loopt'], ['Onderbuik', 'Ik leg de cijfers op tafel, zodat niemand hoeft te gokken']]],
-    ['Wat bouw je?', [['Dashboards', 'Eén blik en je weet waar je moet bijsturen'], ['AI-agents', 'Zij doen het uitzoekwerk, jij neemt het besluit'], ['Platform', 'Eén basis voor alle BI, klaar om mee te groeien']]],
+    ['Wat bouw je?', [['Dashboards', 'Eén blik en je weet waar je moet bijsturen'], ['AI-agents', 'Zij doen het uitzoekwerk, jij neemt het besluit'], ['Platform', 'Eén basis voor alle dashboards, klaar om mee te groeien']]],
     ['Hoe kwam je hier?', [['Studie', 'Technische Bedrijfskunde aan de Hanzehogeschool'], ['2022', 'Variass, stage: de productie van medische apparatuur verbeterd'], ['2022', 'Scopus: een jaar fulltime bestuur en acquisitie'], ['2026', 'Simian: gekomen om af te studeren, gebleven als analist']]],
     ['Waar help je mee?', [['Proces', 'Als het elke week op dezelfde plek vastloopt'], ['Data', 'Als er van alles wordt gemeten en niemand er iets mee doet'], ['AI', 'Als de demo werkte en de praktijk nog niet']]]
   ];
@@ -305,7 +309,7 @@ main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;paddi
 
   /* Werkwijze: het pakje loopt langs drie van de vijf machines. [naam, uitleg, machine, x, y] */
   const stappen = [
-    ['Meten', 'Ik vergelijk per productiestap hoe lang orders wachten voordat het werk verdergaat.', 0, 17.5, 10.1],
+    ['Meten', 'Ik kijk per productiestap eerst of de metingen kloppen, en dan hoe lang orders wachten.', 0, 17.5, 10.1],
     ['Laten zien', 'Ik maak een dashboard dat laat zien waar werk zich opstapelt.', 2, 102.8, 59.4],
     ['Bijsturen', 'Elke week kijk ik met het team wat opvalt, en wie het oppakt.', 4, 188.2, 108.6]
   ];
@@ -323,17 +327,18 @@ main{display:flex;flex-direction:column;max-width:1232px;min-height:100svh;paddi
   /* Projecten: [adres, naam, stand, kleur, letterkleur]. Zelfde volgorde en kleuren als in het portfolio. */
   [
     ['voorspellen', 'Weten hoe druk het wordt', 'In gebruik', '#00AEEF', '#15181A'],
-    ['wachttijd', 'Zien waar werk wacht', 'Afgerond', '#C4006F', '#fff'],
+    ['wachttijd', 'Zien waar werk wacht', 'Afgerond', '#EC008C', '#15181A'],
     ['platform', 'Alle cijfers op één plek', 'In gebruik', '#FFF200', '#15181A'],
     ['klachten', 'Klachten sorteren met AI', 'In validatie', '#15181A', '#fff'],
     ['datavraag', 'Vragen stellen aan de data', 'Prototype', '#D5E0E8', '#15181A']
   ].forEach(([adres, naam, stand, k, t], i) => {
     const l = document.createElement('li'), a = document.createElement('a');
     a.href = '/portfolio/#' + adres; a.style.cssText = '--k:' + k + ';--t:' + t; a.append(el('i', i + 1), el('b', naam), el('small', stand));
-    // Onthoud dit kennismakingsmoment, zodat de weg terug geen nieuwe datum maakt.
-    a.addEventListener('click', () => { const waar = veld.value.trim(); try { sessionStorage.setItem('kennismaking', '/' + (waar ? '?waar=' + encodeURIComponent(waar) : '') + location.hash); } catch (e) {} });
+    a.dataset.portfolio = '';
     l.append(a); $('projecten').append(l);
   });
+  // Onthoud dit kennismakingsmoment, zodat de weg terug geen nieuwe datum maakt.
+  document.querySelectorAll('[data-portfolio]').forEach((a) => a.addEventListener('click', () => { const waar = veld.value.trim(); try { sessionStorage.setItem('kennismaking', '/' + (waar ? '?waar=' + encodeURIComponent(waar) : '') + location.hash); } catch (e) {} }));
   strook(0);
 
   // Keuzegroepen: Tab gaat naar de gekozen optie, pijltjes lopen langs de andere, spatie of Enter kiest.
